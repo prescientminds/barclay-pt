@@ -160,7 +160,7 @@ function placeDives() {
     place(left, -1); place(right, 1);
     // the issues box lives in one fixed slot, bottom left; it narrows so it never reaches the drawing
     const boxLeft = innerWidth * 0.08;
-    ui.concerns.style.width = `${Math.round(Math.max(260, Math.min(420, bb.minX - margin - boxLeft)))}px`;
+    ui.concerns.style.width = `${Math.round(Math.max(290, Math.min(420, bb.minX - margin - boxLeft)))}px`;
   }
 }
 
