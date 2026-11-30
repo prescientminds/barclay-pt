@@ -48,3 +48,10 @@ ankle → foot-numbness · knee → anterior-knee-pain, it-band-pain · hip → 
 - 2026-11-29 (late): stage copy cards removed; the dive's issues box sits in that slot (bottom-left, `.concerns`, width narrows to stay off the drawing); muscles stay as dynamic labels. Git initialised (first commit). `public/hdri` moved to `unused/` (21 MB, unused).
 - PUBLISHED 2026-11-29 by Michael (repo prescientminds/barclay-pt, Pages from gh-pages). Command used: GitHub Pages via `gh repo create prescientminds/barclay-pt --public --source=. --remote=origin --push && npx gh-pages -d dist && gh api -X POST repos/prescientminds/barclay-pt/pages -f 'source[branch]=gh-pages' -f 'source[path]=/'` → https://prescientminds.github.io/barclay-pt/ . Rebuild+redeploy later = `npm run build && npx gh-pages -d dist`.
 - LIVE: https://prescientminds.github.io/barclay-pt/ (verified: index, issue pages, photos, fonts, terrain all 200; rider renders; only 404 is the root favicon). Redeploy = `npm run build && npx gh-pages -d dist`; source = `git push`.
+- 2026-11-30: favicon set from the gear mark (`public/brand/favicon-32/64.png`, `apple-touch-icon.png`, `icon-512.png`), linked on index and issue pages; live. Labels verified clear of the issues box on the live hip dive.
+
+## Open
+- About copy: Will's answers (`QUESTIONS-FOR-WILL.md`) for Who / What he does / Other clients; confirm he served as Project Echelon Racing's PT; confirm the headshot choice.
+- Book link: `.cta` points to `#`; needs a booking URL or email.
+- Mobile pass (sitemap hidden under 900px; no touch nav to the dives yet).
+- Pose sequences: hand-tune any Michael flags on /pose-sheet.html.
