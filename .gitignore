@@ -1,0 +1,7 @@
+node_modules/
+dist/
+unused/
+.venv/
+shots/
+.playwright-mcp/
+.DS_Store
