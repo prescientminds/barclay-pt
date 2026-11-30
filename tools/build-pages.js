@@ -40,6 +40,7 @@ for (const f of files) {
   const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(d.name)} · Barclay Physical Therapy</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../brand/favicon-32.png"><link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
 <link rel="stylesheet" href="../src/pages.css"></head>
 <body>
 <header class="top"><a class="brand" href="../index.html"><img src="../brand/logo-word.png" alt="Barclay Physical Therapy"></a><a class="back" href="./index.html">All issues</a></header>
@@ -60,7 +61,8 @@ for (const f of files) {
   writeFileSync(join(root, 'issues', `${d.slug}.html`), html);
   index.push(d);
 }
-const idx = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Issues · Barclay Physical Therapy</title><link rel="stylesheet" href="../src/pages.css"></head>
+const idx = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Issues · Barclay Physical Therapy</title><link rel="icon" type="image/png" sizes="32x32" href="../brand/favicon-32.png"><link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../src/pages.css"></head>
 <body><header class="top"><a class="brand" href="../index.html"><img src="../brand/logo-word.png" alt="Barclay Physical Therapy"></a></header>
 <main class="issue"><h1>Common issues</h1><p class="lede">Eight things that bring cyclists in, what is going on, and five exercises for each.</p>
 <ul class="issue-list">${index.map((d) => `<li><a href="./${d.slug}.html"><span class="t">${esc(d.name)}</span><span class="s">${esc(d.area)}</span></a></li>`).join('')}</ul></main></body></html>`;
