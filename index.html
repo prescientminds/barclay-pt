@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barclay Physical Therapy · Get back on the bike</title>
+  <meta name="theme-color" content="#f3ecdc" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header class="brand">
+    <a class="logo" href="#top" aria-label="Barclay Physical Therapy"><img src="./brand/logo-word.png" alt="Barclay Physical Therapy"></a>
+    <nav class="sitemap" aria-label="Site">
+      <div class="menu">
+        <a href="#ride" data-jump="ankle" class="menu-top">Treatment</a>
+        <div class="sub">
+          <a href="#ride" data-jump="ankle">Foot &amp; ankle</a>
+          <a href="#ride" data-jump="knee">Knee</a>
+          <a href="#ride" data-jump="hip">Hip</a>
+          <a href="#ride" data-jump="back">Back</a>
+          <a href="#ride" data-jump="shoulder">Neck &amp; hands</a>
+        </div>
+      </div>
+      <a href="#issues">Issues</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <aside class="hud">
+    <div><small>Knee</small><b data-knee>—</b></div>
+    <div><small>Cadence</small><b data-cadence>—</b></div>
+    <div><small>Gear</small><b data-gear>—</b></div>
+    <div class="where"><small data-place>—</small><b data-stage>—</b></div>
+  </aside>
+
+  <ul class="cassette" aria-label="Stages">
+    <li><a href="#spin"><i></i><span>Spin</span></a></li>
+    <li><a href="#roll"><i></i><span>Roll</span></a></li>
+    <li><a href="#climb"><i></i><span>Climb</span></a></li>
+    <li><a href="#summit"><i></i><span>Summit</span></a></li>
+  </ul>
+
+  <div class="callouts" aria-hidden="true"></div>
+
+  <aside class="panel" hidden>
+    <button class="panel-close" aria-label="Close">Close</button>
+    <p class="label" data-panel-structures></p>
+    <h3 data-panel-name></h3>
+    <h4>Common issues</h4>
+    <ul data-panel-issues></ul>
+    <h4>Exercises</h4>
+    <ul data-panel-exercises></ul>
+    <p class="panel-note">Draft content for review. Will's clinical judgement replaces every line here.</p>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <h1>Get back<br>on the <em>bike.</em></h1>
+      <p class="lede">Cycling-specific physical therapy. The leg is a crank: hip, knee, ankle driving a circle. We rebuild the stroke from the first easy spin to the summit.</p>
+      <p class="scrollcue">Scroll to begin</p>
+    </section>
+
+    <div id="stages">
+      <section id="spin"></section>
+      <section id="roll"></section>
+      <section id="climb"></section>
+      <section id="summit"></section>
+    </div>
+  </main>
+
+  <footer class="below">
+    <section id="issues" class="issues">
+      <h2>Common issues</h2>
+      <p class="lede">Eight things that bring cyclists in. Each page covers what is going on, what to check on the bike, and five exercises drawn step by step.</p>
+      <ul class="issue-list">
+        <li><a href="./issues/anterior-knee-pain.html"><span class="t">Anterior knee pain</span><span class="s">Knee</span></a></li>
+        <li><a href="./issues/low-back-pain.html"><span class="t">Low back pain</span><span class="s">Lower back</span></a></li>
+        <li><a href="./issues/neck-pain.html"><span class="t">Neck pain</span><span class="s">Neck and shoulders</span></a></li>
+        <li><a href="./issues/hand-numbness.html"><span class="t">Hand numbness</span><span class="s">Hands</span></a></li>
+        <li><a href="./issues/it-band-pain.html"><span class="t">IT band pain</span><span class="s">Knee</span></a></li>
+        <li><a href="./issues/saddle-region.html"><span class="t">Saddle sores and perineal numbness</span><span class="s">Hip and pelvis</span></a></li>
+        <li><a href="./issues/foot-numbness.html"><span class="t">Foot numbness and hot foot</span><span class="s">Foot and ankle</span></a></li>
+        <li><a href="./issues/hip-pain.html"><span class="t">Hip pain</span><span class="s">Hip and glutes</span></a></li>
+      </ul>
+    </section>
+    <section id="about" class="about">
+      <div class="about-head">
+        <figure class="photo portrait"><img src="./photos/will-headshot.jpg" alt="Will Barclay" loading="lazy"></figure>
+        <div class="about-text">
+          <h2>Will Barclay</h2>
+          <div class="cols">
+            <div><h3>Who</h3><p>[Will's background, training and credentials. Pending his answers.]</p></div>
+            <div><h3>What he does</h3><p>[Assessment, bike fit, rehabilitation and return-to-riding plans. Pending the services list and what he calls the specialty.]</p></div>
+          </div>
+          <p class="social"><a href="https://www.instagram.com/willbarclay/" target="_blank" rel="noopener">@willbarclay on Instagram</a></p>
+          <a class="cta" href="#">Book a cycling assessment</a>
+        </div>
+      </div>
+      <div class="practice">
+        <figure class="photo"><img src="./photos/will-treating.jpg" alt="Will Barclay treating a rider" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/treatment-hands.jpg" alt="Hands-on treatment of a cyclist's thigh" loading="lazy"></figure>
+      </div>
+      <figure class="photo wide"><img src="./photos/team-nationals.jpg" alt="Project Echelon Racing at the 2026 US Pro Road National Championships" loading="lazy"><figcaption>Project Echelon Racing, US Pro Road National Championships, Charleston, West Virginia, June 2026.</figcaption></figure>
+      <div class="cols two">
+        <div><h3>Project Echelon Racing</h3>
+          <p>Project Echelon Racing is a UCI Continental road team run by a veterans' nonprofit. The team educates, equips and empowers veterans through physical activity, and the racing is the vehicle. It began as a small Midwest program, stepped up to the Continental level in 2023, and rode its ninth season in 2026.</p>
+          <p>In June 2026 Luke Elphingstone won the US Pro Criterium National Championship in Charleston, West Virginia, the team's second elite men's national title. The 2025 season brought Eric Brunner second overall at the Tour of the Gila, Quinn Felton the overall at the Tour de Tahiti, and stage podiums at the Volta a Portugal.</p>
+          <p>Will Barclay has served as the team's physical therapist.</p></div>
+        <div><h3>Other clients and engagements</h3><p>[Individual riders, clubs, events, workshops, remote plans. Pending.]</p></div>
+      </div>
+      <div class="strip">
+        <figure class="photo"><img src="./photos/crit-night-blur.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/sprint-blur.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/tt-blur.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/corner-pack.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/crit-corner.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/crit-dusk.jpg" alt="" loading="lazy"></figure>
+      </div>
+      <div class="places">
+        <figure class="photo tall"><img src="./photos/alps-road.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/desert-climb.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo"><img src="./photos/alps-descent.jpg" alt="" loading="lazy"></figure>
+        <figure class="photo tall"><img src="./photos/alps-village.jpg" alt="" loading="lazy"></figure>
+      </div>
+    </section>
+    <p class="colophon"><img src="./brand/logo.png" alt="Barclay Physical Therapy" class="logo-foot"></p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

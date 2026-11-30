@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<style>@font-face{font-family:"Fraunces";src:url("/fonts/fraunces-v38-latin-300.woff2") format("woff2");font-weight:300}
+@font-face{font-family:"Switzer";src:url("/fonts/Switzer-Medium.woff2") format("woff2");font-weight:500}
+.w{font:300 74px "Fraunces",Georgia,serif;letter-spacing:.06em;fill:#1f2a2b} .s{font:500 14px "Switzer",Arial,sans-serif;letter-spacing:.32em;fill:#1f2a2b}</style>
+<rect width="600" height="600" fill="#f3ecdc"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- thigh from hip, down to the knee-gear, shin to the pedal -->
+  <path d="M180 150 C 230 160, 265 200, 292 238" stroke="#1f2a2b" stroke-width="4"/>
+  <path d="M332 282 C 352 300, 372 330, 392 352" stroke="#1f2a2b" stroke-width="4"/>
+  <!-- the knee: a gear whose teeth fade out on the leg side -->
+  <path d="M292 238 a 28 28 0 1 1 40 44" stroke="#1f2a2b" stroke-width="4"/>
+  <path d="M318 226 l 6 -10 M335 232 l 10 -6 M346 246 l 11 -2 M349 262 l 10 3 M344 278 l 6 9" stroke="#1f5f6b" stroke-width="4"/>
+  <!-- the pedal circle, suggested -->
+  <path d="M392 352 a 46 46 0 0 1 -38 68" stroke="#1f5f6b" stroke-width="3" opacity=".9"/>
+  <path d="M352 386 a 46 46 0 0 1 8 -38" stroke="#1f2a2b" stroke-width="3" opacity=".35"/>
+</g><text class="w" x="300" y="470" text-anchor="middle">BARCLAY</text>
+<text class="s" x="300" y="508" text-anchor="middle">PHYSICAL THERAPY</text></svg>

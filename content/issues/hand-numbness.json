@@ -1,0 +1,227 @@
+{
+  "slug": "hand-numbness",
+  "name": "Hand numbness",
+  "area": "Hands",
+  "summary": "Tingling, numbness or weakness in the hand that comes on during a ride and may linger after. It comes from weight and vibration through the heel of the hand or the wrist, usually on a bike with too much reach or bars set too low.",
+  "structures": "The ulnar nerve where it passes the heel of the hand (Guyon's canal) is the usual site; clinics call this handlebar palsy. Less often the median nerve at the wrist (carpal tunnel), and the small muscles of the hand once weakness develops.",
+  "signs": [
+    "Numbness or tingling in the ring and little fingers",
+    "Tingling in the thumb, index and middle fingers when the median nerve is involved",
+    "Weakness spreading the fingers or gripping",
+    "Comes on gradually within a ride",
+    "Can last for days after a multi-day event"
+  ],
+  "causes": [
+    "Reach too long or bars too low, putting too much weight on the hands",
+    "Handlebar angle and hood position that bend the wrist",
+    "Saddle nose tilted down, shifting weight onto the wrists",
+    "Long rides with the hands held in one position",
+    "Over-gripping and bar vibration",
+    "Weak core, so the arms carry load the trunk should"
+  ],
+  "exercises": [
+    {
+      "name": "Ulnar nerve glide",
+      "purpose": "Mobilises the ulnar nerve through the wrist, elbow and shoulder so it slides rather than catches.",
+      "poses": "ulnar nerve glide",
+      "steps": [
+        "Stand with one arm out to the side at shoulder height, elbow straight.",
+        "Turn the palm down and bend the wrist back so the fingers point toward the floor.",
+        "Slowly bend the elbow, bringing the hand toward the head.",
+        "Straighten the elbow while keeping the wrist extended.",
+        "Repeat."
+      ],
+      "dose": "10 reps, about 3 seconds each, twice daily (Roadman); 30 seconds of continuous movement, no hold (Oh); 10 slow reps, 3 to 4 times per day (Kasin).",
+      "note": "Bicycling SA and Brujula Bike use an elbow-at-90-degrees version with alternating head tilts, and Roadman specifies palm up where Oh specifies palm down; palm down with the wrist extended is the version two sources share.",
+      "sources": [
+        "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain",
+        "https://roadmancycling.com/blog/cycling-wrist-hand-numbness-guide",
+        "https://www.bicycling.co.za/health/3-nerve-flossing-exercises-to-ease-hand-numbness-on-the-bike/",
+        "https://en.brujulabike.com/neurodynamics-simple-exercises-hands/",
+        "https://www.physio-pedia.com/Cyclist%27s_palsy"
+      ]
+    },
+    {
+      "name": "Median nerve glide",
+      "purpose": "Mobilises the median nerve through the carpal tunnel.",
+      "poses": "median nerve glide",
+      "steps": [
+        "Stand with the arm held out to the side at 90 degrees.",
+        "Extend the wrist back as if holding a tray, palm up.",
+        "Bend and straighten the elbow, moving it back and forth.",
+        "Do not hold the end position; keep moving."
+      ],
+      "dose": "30 seconds of continuous movement (Oh); 10 reps, twice daily (Roadman); 10 reps per arm, up to 3 to 4 times a day (Brujula Bike).",
+      "note": "St George's gives two further glides (elbow at the side with the hand pulled back, then straightening; and the wrist taken backward with the palm facing outward), and Roadman adds a head tilt away from the arm; the elbow bend-and-straighten with the wrist extended is the shared version.",
+      "sources": [
+        "https://www.stgeorges.nhs.uk/wp-content/uploads/2024/10/THE_MNG.pdf",
+        "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain",
+        "https://roadmancycling.com/blog/cycling-wrist-hand-numbness-guide",
+        "https://en.brujulabike.com/neurodynamics-simple-exercises-hands/"
+      ]
+    },
+    {
+      "name": "Wrist flexor stretch",
+      "purpose": "Lengthens the forearm flexors that pass through the carpal tunnel and tighten from gripping.",
+      "poses": "wrist flexor stretch",
+      "steps": [
+        "Extend the affected arm in front of you, palm down.",
+        "Bend the wrist back so the fingers point up.",
+        "Use the other hand to gently bend the wrist further until there is a mild to medium stretch in the forearm.",
+        "Hold at least 15 to 30 seconds.",
+        "Repeat 2 to 4 times."
+      ],
+      "dose": "Hold 15 to 30 seconds, 2 to 4 reps (Kaiser); 3 reps, hold 20 seconds (Roadman).",
+      "note": "Roadman does this palm up with the other hand pulling the fingers down; Oh gives a table version, palms flat and leaning forward until the wrists stretch.",
+      "sources": [
+        "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+        "https://roadmancycling.com/blog/cycling-wrist-hand-numbness-guide",
+        "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain"
+      ]
+    },
+    {
+      "name": "Wrist extensor stretch",
+      "purpose": "Lengthens the forearm extensors loaded by a hyperextended wrist on the hoods.",
+      "poses": "wrist extensor stretch",
+      "steps": [
+        "Extend the affected arm in front of you, palm up.",
+        "Bend the wrist so the fingers point down.",
+        "Use the other hand to gently press the back of the hand down until there is a mild to medium stretch.",
+        "Hold at least 15 to 30 seconds.",
+        "Repeat 2 to 4 times, then repeat the whole sequence with the other arm."
+      ],
+      "dose": "Hold 15 to 30 seconds, 2 to 4 reps (Kaiser); 3 reps, hold 20 seconds (Roadman).",
+      "note": "Kaiser writes this palm up; Roadman and Oh write it palm down with the other hand pressing the back of the hand. Both produce wrist flexion; palm down is the more common description.",
+      "sources": [
+        "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+        "https://roadmancycling.com/blog/cycling-wrist-hand-numbness-guide",
+        "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain"
+      ]
+    },
+    {
+      "name": "Grip and hand strengthening",
+      "purpose": "Restores strength in the ulnar-supplied hand muscles once compression is removed.",
+      "equipment": "Soft rubber ball; pen or coin",
+      "poses": "grip strengthening",
+      "steps": [
+        "Hold a soft rubber ball in the affected hand.",
+        "Squeeze and hold 10 seconds.",
+        "Release.",
+        "Repeat 10 times, building gradually to 3 sets of 10."
+      ],
+      "dose": "10 reps, building to 3 sets of 10; finger squeeze: hold a pen, coin or sheet of paper between two fingers for 10 seconds, 5 reps per finger pair (Physio-pedia).",
+      "sources": [
+        "https://www.physio-pedia.com/Cyclist%27s_palsy",
+        "https://www.220triathlon.com/training/injuries/cyclist-palsy-what-it-is-and-how-to-treat-it/",
+        "https://asht.org/sites/asht/files/docs/2025/Cyclist's%20Palsy%202025.pdf"
+      ]
+    }
+  ],
+  "fit": [
+    "Raise the bars 10 to 20 mm or shorten the stem to take weight off the hands",
+    "Level a nose-down saddle; move back a saddle that sits too far forward",
+    "Rotate the bars or hoods so forearm and hand sit roughly in line, wrist neutral",
+    "Keep the elbows softly bent, about 15 to 20 degrees, to absorb vibration",
+    "Change hand position every 10 to 15 minutes across hoods, tops and drops",
+    "Pad the contact point: bar tape 3 mm or thicker, gel inserts, padded gloves",
+    "Run wider tyres at lower pressure and build trunk endurance so the core carries the torso"
+  ],
+  "sources": [
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Cyclingnews",
+      "url": "https://www.cyclingnews.com/features/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling, The Injury Clinic (Geelong)",
+      "url": "https://theinjuryclinic.com.au/cycling/",
+      "type": "clinic"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Back In Motion Como",
+      "url": "https://backinmotion.com.au/como/news/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "clinic"
+    },
+    {
+      "title": "Bicycling Injuries, Henry Ford Health Sports Medicine",
+      "url": "https://www.henryford.com/services/sports-medicine/injuries/bicycling",
+      "type": "clinic"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Cycling injuries, decoded, Ohio State Wexner Medical Center",
+      "url": "https://health.osu.edu/wellness/exercise-and-nutrition/cycling-injuries-and-bike-pain",
+      "type": "clinic"
+    },
+    {
+      "title": "Wilber et al., Overuse injuries among recreational cyclists, Int J Sports Med 1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7649713/",
+      "type": "academic"
+    },
+    {
+      "title": "Ulnar Neuropathy (Handlebar Palsy): Exercises, Kaiser Permanente / Healthwise",
+      "url": "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+      "type": "clinic"
+    },
+    {
+      "title": "Median Nerve Gliding, St George's University Hospitals NHS hand therapy",
+      "url": "https://www.stgeorges.nhs.uk/wp-content/uploads/2024/10/THE_MNG.pdf",
+      "type": "clinic"
+    },
+    {
+      "title": "Cyclist's palsy, Physio-pedia",
+      "url": "https://www.physio-pedia.com/Cyclist%27s_palsy",
+      "type": "academic"
+    },
+    {
+      "title": "Cyclist's Palsy patient resource, American Society of Hand Therapists",
+      "url": "https://asht.org/sites/asht/files/docs/2025/Cyclist's%20Palsy%202025.pdf",
+      "type": "academic"
+    },
+    {
+      "title": "Top 7 wrist mobility exercises for cycling, Cycling Weekly",
+      "url": "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "3 nerve flossing exercises to ease hand numbness on the bike, Bicycling South Africa",
+      "url": "https://www.bicycling.co.za/health/3-nerve-flossing-exercises-to-ease-hand-numbness-on-the-bike/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cyclist palsy: what it is and how to treat it, 220 Triathlon",
+      "url": "https://www.220triathlon.com/training/injuries/cyclist-palsy-what-it-is-and-how-to-treat-it/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Neurodynamics: simple exercises to prevent hand numbness, Brujula Bike",
+      "url": "https://en.brujulabike.com/neurodynamics-simple-exercises-hands/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling wrist and hand numbness guide, Roadman Cycling",
+      "url": "https://roadmancycling.com/blog/cycling-wrist-hand-numbness-guide",
+      "type": "independent"
+    },
+    {
+      "title": "Handlebar Palsy, Hand Therapy Academy",
+      "url": "https://www.handtherapyacademy.com/diagnoses/handlebar-palsy-also-know-as-ulnar-nerve-compression",
+      "type": "clinic"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

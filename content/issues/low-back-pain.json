@@ -1,0 +1,253 @@
+{
+  "slug": "low-back-pain",
+  "name": "Low back pain",
+  "area": "Lower back",
+  "summary": "A dull ache or stiffness across the lower back that builds over a ride. It comes from holding a bent-forward position for hours with little change, usually on a bike with too much reach or a saddle set too high.",
+  "structures": "The lower spine (lumbar spine), its discs and small joints (facet joints), and the muscles and ligaments that hold it. Hip flexors pulling on their spinal attachment and tight hamstrings add to the load.",
+  "signs": [
+    "Ache across the lower back that grows with time in the saddle",
+    "Eases once off the bike",
+    "Usually no leg symptoms; pain down the leg can mean the disc is involved",
+    "A more rounded riding position than riders without back pain"
+  ],
+  "causes": [
+    "Reach too long, stem too long or bars too low",
+    "Saddle too high, so the hips rock and the spine rotates",
+    "Saddle tilted nose-down",
+    "Wrong frame size",
+    "Weak or low-endurance core and poor glute activation",
+    "Long hours in flexion, compounded by desk work, tight hip flexors and hamstrings"
+  ],
+  "exercises": [
+    {
+      "name": "Plank",
+      "purpose": "Builds endurance in the deep abdominals and back extensors that hold the riding position.",
+      "equipment": "Mat.",
+      "poses": "plank",
+      "steps": [
+        "Lie face down and support yourself on the forearms and toes, elbows directly under the shoulders, feet 8 to 10 inches apart.",
+        "Keep the back straight and draw the abdominals in.",
+        "Keep the back of the neck long and look at the floor.",
+        "Do not let the back sag or the buttocks rise.",
+        "Hold. There is no movement."
+      ],
+      "dose": "Hold 20 to 30 seconds, extending in 15-second increments as you get stronger, up to 1 minute; 3 to 5 repetitions.",
+      "sources": [
+        "https://www.physio-pedia.com/Cyclist%27s_Back",
+        "https://stg.tri247.com/triathlon-health/injury-treatment/physio-corner-cycling-lower-back-pain",
+        "https://www.active.com/cycling/articles/4-exercises-to-prevent-back-pain-from-cycling",
+        "https://www.mendcolorado.com/?p=13138",
+        "https://www.hingehealth.com/resources/articles/lower-back-pain-cycling"
+      ]
+    },
+    {
+      "name": "Bird dog",
+      "purpose": "Trains the back extensors and glutes to hold the spine still while the limbs move.",
+      "poses": "bird dog",
+      "steps": [
+        "Start on all fours with hands under the shoulders and knees under the hips, back straight.",
+        "Engage the core to keep the spine neutral.",
+        "Lift one arm forward and the opposite leg back, both level with the back and no higher.",
+        "Reach as if touching two walls just out of reach.",
+        "Return to the start and switch sides."
+      ],
+      "dose": "10 per side, 2 to 3 sets; optional 5-second hold at full extension.",
+      "note": "Physio4Life keeps the exercise supine, extending one leg while the back stays still, 15 per side.",
+      "sources": [
+        "https://trainright.com/strength-training-back-exercises-for-cycling/",
+        "https://www.active.com/cycling/articles/4-exercises-to-prevent-back-pain-from-cycling",
+        "https://www.physio-pedia.com/Cyclist%27s_Back",
+        "https://www.hingehealth.com/resources/articles/lower-back-pain-cycling",
+        "https://www.mendcolorado.com/?p=13138"
+      ]
+    },
+    {
+      "name": "Dead bug",
+      "purpose": "Teaches the hips to move without the lumbar spine arching.",
+      "equipment": "None; optional small ball or thick towel pressed between one hand and the same-side thigh.",
+      "poses": "dead bug",
+      "steps": [
+        "Lie face up with arms pointing to the ceiling and hips and knees bent to 90 degrees, feet in the air.",
+        "Engage the core and keep the low back on the ground.",
+        "Slowly lower one arm overhead while straightening the opposite leg.",
+        "Stop before the back arches, even if the limbs are not fully extended.",
+        "Return to the start and repeat with the other arm and leg."
+      ],
+      "dose": "2 sets of 8 to 10 per side.",
+      "sources": [
+        "https://trainright.com/strength-training-back-exercises-for-cycling/",
+        "https://summitpt-nj.squarespace.com/blog/low-back-pain-in-cycling-and-how-to-fix-it",
+        "https://www.mendcolorado.com/?p=13138",
+        "https://www.bikeradar.com/advice/fitness-and-training/lower-back-pain-cycling",
+        "https://www.bikeradar.com/advice/fitness-and-training/it-band-injuries-and-cycling-what-you-need-to-know"
+      ]
+    },
+    {
+      "name": "Glute bridge",
+      "purpose": "Strengthens glutes that under-fire on the bike so the lumbar extensors stop compensating.",
+      "equipment": "None; optional band above the knees.",
+      "poses": "glute bridge",
+      "steps": [
+        "Lie on your back with knees bent and feet flat about shoulder-width apart.",
+        "Press the feet down and squeeze the glutes.",
+        "Raise the hips until the knees, hips and shoulders form a straight line.",
+        "Hold at the top for a few seconds.",
+        "Lower under control. Do not raise the hips so high that the spine hyperextends."
+      ],
+      "dose": "2 to 3 sets of 8 to 12; single-leg version 10 per side.",
+      "note": "Mend Colorado's cited study and Roadman use the single-leg version; TrainRight's back article swaps in an isometric bridge held up to 30 seconds.",
+      "sources": [
+        "https://trainright.com/best-glute-exercises-cyclists-gluteal/",
+        "https://trainright.com/strength-training-back-exercises-for-cycling/",
+        "https://www.mendcolorado.com/?p=13138",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://rouvy.com/blog/exercises-for-tight-hips-cyclists"
+      ]
+    },
+    {
+      "name": "Kneeling hip flexor stretch",
+      "purpose": "Lengthens hip flexors shortened by hours of hip flexion, which otherwise pull the pelvis forward and load the lumbar spine.",
+      "equipment": "None; wall or couch for the couch-stretch version.",
+      "poses": "kneeling hip flexor stretch",
+      "steps": [
+        "Kneel on one knee with the other foot forward, the stretched leg behind.",
+        "Tuck the pelvis slightly and squeeze the glute on the kneeling side.",
+        "Shift the hips forward until a stretch is felt in the front of the hip and thigh.",
+        "Tilt the pelvis backward to deepen the stretch.",
+        "Hold, then switch sides."
+      ],
+      "dose": "Hold 20 to 30 seconds, 3 repetitions per side.",
+      "note": "The couch stretch (TrainingPeaks, Rouvy, Roadman) places the rear shin up a wall or sofa to add the quadriceps; the plain half-kneeling version is more common.",
+      "sources": [
+        "https://www.hingehealth.com/resources/articles/lower-back-pain-cycling",
+        "https://www.trainingpeaks.com/coach-blog/how-to-help-cyclists-reduce-low-back-pain/",
+        "https://www.physio-pedia.com/Cyclist%27s_Back",
+        "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+        "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Cyclingnews",
+      "url": "https://www.cyclingnews.com/features/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common Cycling Injuries, HSS Rehabilitation",
+      "url": "https://www.hss.edu/health-library/move-better/common-cycling-injuries",
+      "type": "clinic"
+    },
+    {
+      "title": "Cycling, The Injury Clinic (Geelong)",
+      "url": "https://theinjuryclinic.com.au/cycling/",
+      "type": "clinic"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Back In Motion Como",
+      "url": "https://backinmotion.com.au/como/news/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "clinic"
+    },
+    {
+      "title": "Bicycling Injuries, Henry Ford Health Sports Medicine",
+      "url": "https://www.henryford.com/services/sports-medicine/injuries/bicycling",
+      "type": "clinic"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Clarsen et al., Overuse injuries in professional road cyclists, Am J Sports Med 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20847225/",
+      "type": "academic"
+    },
+    {
+      "title": "Wilber et al., Overuse injuries among recreational cyclists, Int J Sports Med 1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7649713/",
+      "type": "academic"
+    },
+    {
+      "title": "Cyclist's Back, Physio-Pedia",
+      "url": "https://www.physio-pedia.com/Cyclist%27s_Back",
+      "type": "academic"
+    },
+    {
+      "title": "Physio Corner: cycling and lower back pain, Physio4Life via TRI247",
+      "url": "https://stg.tri247.com/triathlon-health/injury-treatment/physio-corner-cycling-lower-back-pain",
+      "type": "clinic"
+    },
+    {
+      "title": "4 Exercises to Prevent Back Pain From Cycling, Active.com",
+      "url": "https://www.active.com/cycling/articles/4-exercises-to-prevent-back-pain-from-cycling",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling and Low Back Pain, Mend Colorado",
+      "url": "https://www.mendcolorado.com/?p=13138",
+      "type": "clinic"
+    },
+    {
+      "title": "Lower back pain after cycling, Hinge Health",
+      "url": "https://www.hingehealth.com/resources/articles/lower-back-pain-cycling",
+      "type": "vendor"
+    },
+    {
+      "title": "Best Back Exercises for Cycling, CTS TrainRight",
+      "url": "https://trainright.com/strength-training-back-exercises-for-cycling/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Low Back Pain in Cycling and How to Fix It, Summit Physical Therapy",
+      "url": "https://summitpt-nj.squarespace.com/blog/low-back-pain-in-cycling-and-how-to-fix-it",
+      "type": "clinic"
+    },
+    {
+      "title": "Lower-back pain from cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/lower-back-pain-cycling",
+      "type": "commercial media"
+    },
+    {
+      "title": "IT band and hip pain from cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/it-band-injuries-and-cycling-what-you-need-to-know",
+      "type": "commercial media"
+    },
+    {
+      "title": "Best Glute Exercises for Cyclists, CTS TrainRight",
+      "url": "https://trainright.com/best-glute-exercises-cyclists-gluteal/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling hip pain: causes and fixes, Roadman Cycling",
+      "url": "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+      "type": "commercial media"
+    },
+    {
+      "title": "Exercises for tight hips for cyclists, Rouvy",
+      "url": "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+      "type": "vendor"
+    },
+    {
+      "title": "How to Help Cyclists Reduce Low Back Pain, TrainingPeaks",
+      "url": "https://www.trainingpeaks.com/coach-blog/how-to-help-cyclists-reduce-low-back-pain/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Patello-femoral syndrome physiotherapy leaflet, Cambridge University Hospitals NHS",
+      "url": "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella",
+      "type": "clinic"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

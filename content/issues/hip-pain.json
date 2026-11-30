@@ -1,0 +1,212 @@
+{
+  "slug": "hip-pain",
+  "name": "Hip pain",
+  "area": "Hip and glutes",
+  "summary": "Pain at the front of the hip, deep in the buttock, or on the outer hip. Cycling keeps the hip bent for hours and loads the same muscles thousands of times, and a closed hip angle from a low front end, long cranks or long reach, or a saddle set too high, adds to it.",
+  "structures": "The hip flexor tendon at the front (iliopsoas); the piriformis deep in the buttock and the sciatic nerve beside it; the bony point of the outer hip (greater trochanter) and its fluid sac (bursa) under the IT band. In impingement, the ball of the hip joint and the rim of its socket (femoral head and acetabular labrum).",
+  "signs": [
+    "Pinching at the front of the hip or groin at the top of the pedal stroke",
+    "Worse in an aggressive, low position",
+    "Deep buttock ache, sometimes with tingling down the leg",
+    "Outer hip tenderness when lying on that side",
+    "Stiff, tight hip flexors off the bike"
+  ],
+  "causes": [
+    "Closed hip angle from a low front end, long cranks or long reach",
+    "Saddle too high, so the IT band rubs over the outer hip",
+    "Saddle height and angle, crank length and cleat position for groin pain",
+    "Long or competitive riding that shortens the hip flexors",
+    "Overworked gluteus maximus irritating the piriformis",
+    "Pre-existing joint damage from other sports in impingement cases"
+  ],
+  "exercises": [
+    {
+      "name": "Half-kneeling hip flexor stretch",
+      "purpose": "Restores hip extension lost to the riding position.",
+      "equipment": "None; a pad under the knee.",
+      "poses": "half-kneeling hip flexor stretch",
+      "steps": [
+        "Kneel on one knee with the other foot forward.",
+        "Tuck the pelvis slightly.",
+        "Squeeze the glute on the kneeling side.",
+        "Shift forward until a stretch is felt at the front of the hip. Keep the lower back out of it by holding the pelvic tuck.",
+        "Hold, then switch sides."
+      ],
+      "dose": "Hold 20 to 30 seconds, 2 to 3 repetitions per side.",
+      "note": "Carepatron offers a standing version (rear foot on a chair) and a Thomas-position version lying back on a bed; Louw stretches the iliopsoas first, then adds a bent-knee hip flexor and quadriceps stretch.",
+      "sources": [
+        "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://www.hingehealth.com/resources/articles/hip-impingement-exercises/",
+        "https://www.sports-injury-physio.com/post/flexibility-exercises-for-cyclists",
+        "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+        "https://www.bikeradar.com/advice/fitness-and-training/build-better-hip-flexors-to-improve-your-cycling"
+      ]
+    },
+    {
+      "name": "Figure-4 stretch",
+      "purpose": "Stretches the deep gluteals and piriformis at the back of the hip.",
+      "poses": "piriformis stretch",
+      "steps": [
+        "Lie on your back and bend both knees.",
+        "Cross one leg over the other so the ankle rests on the opposite knee.",
+        "Relax, breathe out, and bring the supporting leg toward the chest.",
+        "To deepen, hold the supporting thigh with both hands and draw it closer.",
+        "Hold, then repeat with the other leg."
+      ],
+      "dose": "Hold 20 to 30 seconds, 3 to 4 repetitions per side.",
+      "note": "Two physios warn against stretching a painful, stiff hip: Broadbent (BikeRadar) says it can aggravate the tissue around an impinging hip, and Summit PT says it \"will frequently make it worse.\"",
+      "sources": [
+        "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+        "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://www.hingehealth.com/resources/articles/hip-impingement-exercises/",
+        "https://summitpt-nj.squarespace.com/blog/groin-and-hip-pain-in-cyclists-and-how-to-fix-it"
+      ]
+    },
+    {
+      "name": "Glute bridge to single leg",
+      "purpose": "Strengthens the gluteus maximus and reverses the hip flexion that causes pinching.",
+      "equipment": "None; optional band above the knees.",
+      "poses": "glute bridge to single leg",
+      "steps": [
+        "Lie on your back with knees bent and feet flat about shoulder-width apart.",
+        "Press the feet down and squeeze the glutes.",
+        "Raise the hips until the knees, hips and shoulders form a straight line.",
+        "Hold at the top, then lower.",
+        "Single-leg version: extend one leg straight, drive through the planted heel to lift the hips, and keep the pelvis level."
+      ],
+      "dose": "2 to 3 sets of 8 to 12; single-leg 3 sets of 10 per side with a 2-second hold at the top.",
+      "sources": [
+        "https://trainright.com/best-glute-exercises-cyclists-gluteal/",
+        "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://www.hingehealth.com/resources/articles/hip-impingement-exercises/"
+      ]
+    },
+    {
+      "name": "Clamshell",
+      "purpose": "Strengthens the gluteus medius to prevent the compensations and imbalances that lead to injury.",
+      "equipment": "Optional resistance band around the knees.",
+      "poses": "clamshell",
+      "steps": [
+        "Lie on your side with knees bent and feet and hips stacked.",
+        "Keep the feet together and lift the top knee as high as possible while the heels stay touching.",
+        "Do not let the pelvis roll back.",
+        "Lower under control.",
+        "Complete the set, then switch sides."
+      ],
+      "dose": "10 to 15 repetitions per side, 2 to 3 sets.",
+      "sources": [
+        "https://cyclingmagazine.ca/?p=100429",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://www.hingehealth.com/resources/articles/hip-impingement-exercises/",
+        "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+        "https://zwiftinsider.com/cycling-injuries-hip"
+      ]
+    },
+    {
+      "name": "Banded lateral walk",
+      "purpose": "Loads the gluteus medius in standing, closer to how the pelvis is stabilised over the saddle.",
+      "equipment": "Mini band or resistance loop.",
+      "poses": "banded lateral walk",
+      "steps": [
+        "Place a mini band around the knees or ankles.",
+        "Stand with feet hip-width apart, toes forward, knees slightly bent, chest up, spine neutral.",
+        "Step sideways until the feet are shoulder-width or slightly wider.",
+        "Bring the trailing foot in, keeping tension on the band.",
+        "Complete the steps in one direction, then return the other way."
+      ],
+      "dose": "10 steps in each direction, 2 to 3 sets.",
+      "sources": [
+        "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://trainright.com/best-glute-exercises-cyclists-gluteal/",
+        "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Bicycling Injuries, Henry Ford Health Sports Medicine",
+      "url": "https://www.henryford.com/services/sports-medicine/injuries/bicycling",
+      "type": "clinic"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common Cycling Injuries, HSS Rehabilitation",
+      "url": "https://www.hss.edu/health-library/move-better/common-cycling-injuries",
+      "type": "clinic"
+    },
+    {
+      "title": "Exercises for tight hips for cyclists, Rouvy",
+      "url": "https://rouvy.com/blog/exercises-for-tight-hips-cyclists",
+      "type": "vendor"
+    },
+    {
+      "title": "Cycling hip pain: causes and fixes, Roadman Cycling",
+      "url": "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+      "type": "commercial media"
+    },
+    {
+      "title": "9 hip impingement exercises, Hinge Health",
+      "url": "https://www.hingehealth.com/resources/articles/hip-impingement-exercises/",
+      "type": "vendor"
+    },
+    {
+      "title": "Flexibility exercises for cyclists, Sports Injury Physio",
+      "url": "https://www.sports-injury-physio.com/post/flexibility-exercises-for-cyclists",
+      "type": "independent"
+    },
+    {
+      "title": "ITB Syndrome Exercises Handout, Carepatron",
+      "url": "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+      "type": "vendor"
+    },
+    {
+      "title": "Build better hip flexors, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/build-better-hip-flexors-to-improve-your-cycling",
+      "type": "commercial media"
+    },
+    {
+      "title": "Groin and Hip Pain in Cyclists, Summit Physical Therapy",
+      "url": "https://summitpt-nj.squarespace.com/blog/groin-and-hip-pain-in-cyclists-and-how-to-fix-it",
+      "type": "clinic"
+    },
+    {
+      "title": "Best Glute Exercises for Cyclists, CTS TrainRight",
+      "url": "https://trainright.com/best-glute-exercises-cyclists-gluteal/",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to strengthen your glute medius, Canadian Cycling Magazine",
+      "url": "https://cyclingmagazine.ca/?p=100429",
+      "type": "commercial media"
+    },
+    {
+      "title": "An Active Approach to Cycling Injuries: Hip, Zwift Insider",
+      "url": "https://zwiftinsider.com/cycling-injuries-hip",
+      "type": "independent"
+    },
+    {
+      "title": "Exercise Program for IT Band Syndrome, UMM Health",
+      "url": "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+      "type": "clinic"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

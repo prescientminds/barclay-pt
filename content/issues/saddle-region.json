@@ -1,0 +1,228 @@
+{
+  "slug": "saddle-region",
+  "name": "Saddle sores and perineal numbness",
+  "area": "Hip and pelvis",
+  "summary": "Saddle sores are skin damage where the body meets the saddle; perineal numbness is pressure on the nerve and blood vessels that run through the same area. Both come from too much pressure or friction on the saddle, from its shape and tilt, from bars set well below it, and from long rides with few breaks.",
+  "structures": "Skin and hair follicles over the sit bones (ischial tuberosities). Deeper, the pudendal nerve in its canal (Alcock's canal) and the arteries beside it, with the urethra and vulva also under pressure.",
+  "signs": [
+    "Raised, tender skin at the sit bones or inner thigh",
+    "Sores that can progress to infection or abscess if ignored",
+    "Genital or perineal numbness and tingling on the bike, sometimes lasting after",
+    "In men, erectile symptoms after long events",
+    "Sit-bone pain, with firm lumps over the sit bones after chronic irritation"
+  ],
+  "causes": [
+    "Hard, narrow or nose-up saddle",
+    "Saddle not set level, or set too high so the hips rock and chafe",
+    "Bars well below the saddle, or tri-bars, pushing weight onto the perineum",
+    "Long rides and multi-day events with few breaks",
+    "Friction, sweat, tight or worn shorts, poor hygiene after rides",
+    "New riders before the tissue adapts"
+  ],
+  "exercises": [
+    {
+      "name": "Stand out of the saddle on an interval",
+      "purpose": "Relieve sustained pressure on the perineum and let blood flow return.",
+      "poses": "standing out of the saddle",
+      "steps": [
+        "Every 10 minutes of seated riding, stand on the pedals and ride out of the saddle.",
+        "Stay up for 10 to 60 seconds.",
+        "Sit back down. Shift hand position on the bars at the same time.",
+        "Do this more often when riding indoors, where there is no coasting.",
+        "If numbness does not go away after getting off the bike, stop riding and get it assessed."
+      ],
+      "dose": "10 seconds every 10 minutes (Burt); 30 to 60 seconds every 10 minutes (Buonomo)",
+      "note": "Six sources agree on the habit and differ on how long to stay up, 10 to 60 seconds.",
+      "sources": [
+        "https://www.cyclinguk.org/blog/ask-expert-what-can-i-do-about-saddle-sores",
+        "https://www.bikeradar.com/advice/fitness-and-training/groin-pain-cycling/",
+        "https://pelvicpainrehab.com/blog/as-the-bicycle-turns-cycling-and-the-pelvic-floor",
+        "https://www.mainlinehealth.org/blog/spinning-and-pelvic-floor",
+        "https://www.cyclingweekly.com/fitness/cycling-and-your-pelvic-floor-what-every-rider-needs-to-know"
+      ]
+    },
+    {
+      "name": "Set the saddle level or slightly nose-down",
+      "purpose": "Move weight onto the sit bones and off the soft tissue at the front.",
+      "equipment": "Allen key, torque wrench, hardcover book or clipboard, phone level app",
+      "steps": [
+        "Set saddle height and fore-aft first. Adjust tilt last.",
+        "Put the bike on a level surface.",
+        "Lay a hardcover book along the full length of the saddle and read the angle with a level app.",
+        "Start with the part of the saddle the pelvis sits on level. Never nose-up.",
+        "Loosen the seatpost clamp, tilt the nose down, re-tighten to the manufacturer's torque.",
+        "Change 1 degree at a time. Stay within 2.5 degrees of level for a flat saddle.",
+        "Take a short test ride, in the drops if the bike has them, and check for perineal pressure.",
+        "Stop when the pelvis feels stable and the hands are not carrying extra weight. Sliding forward means too far nose-down.",
+        "Change one thing at a time. Never make a big change before a long ride."
+      ],
+      "dose": "1-degree steps; within 2.5 degrees of level (Medicine of Cycling Bike Fit Task Force); 0 to 2 degrees nose-down for a flat saddle (Oh)",
+      "note": "Seven sources say level or slightly nose-down and none allows nose-up; the exact range differs, from 0 to 2 degrees (Oh) to 2 to 3 degrees (Burt).",
+      "sources": [
+        "https://cyclingweekly.com/fitness/bike-fit/should-you-tilt-your-saddle-heres-how-to-find-the-correct-saddle-angle-for-you",
+        "https://www.bikeradar.com/advice/sizing-and-fit/how-to-adjust-your-mountain-bike-saddle-angle",
+        "https://www.bikeradar.com/advice/fitness-and-training/groin-pain-cycling/",
+        "https://www.cyclinguk.org/blog/ask-expert-what-can-i-do-about-saddle-sores",
+        "https://www.bikeradar.com/advice/health/how-to-avoid-and-treat-saddle-sores",
+        "https://www.adventurecycling.org/blog/make-it-fit-saddle-adjustments-for-women/"
+      ],
+      "poses": "saddle tilt"
+    },
+    {
+      "name": "Match the saddle to your sit bones",
+      "purpose": "Put weight on the sit bones instead of the perineum.",
+      "equipment": "Corrugated cardboard or a firm cushion, tape measure",
+      "steps": [
+        "Sit on corrugated cardboard, lean forward slightly as on the bike, stand up and measure between the centres of the two dents.",
+        "Choose a saddle whose width matches that measurement.",
+        "Choose a saddle for the discipline you ride.",
+        "Try a cut-out or channel saddle if numbness persists.",
+        "Try before buying. Many brands offer a 30-day return.",
+        "Once a saddle works, use the same model on every bike.",
+        "If a saddle is not working, stop persevering with it."
+      ],
+      "note": "Cut-outs suit some riders and can raise pressure along the pudendal nerve in others. Treat a cut-out as something to test.",
+      "sources": [
+        "https://www.cyclinguk.org/blog/ask-expert-what-can-i-do-about-saddle-sores",
+        "https://www.bikeradar.com/advice/health/how-to-avoid-and-treat-saddle-sores",
+        "https://www.bikeradar.com/advice/fitness-and-training/groin-pain-cycling/",
+        "https://pelvicpainrehab.com/blog/as-the-bicycle-turns-cycling-and-the-pelvic-floor",
+        "https://www.mainlinehealth.org/blog/spinning-and-pelvic-floor",
+        "https://www.adventurecycling.org/blog/make-it-fit-saddle-adjustments-for-women/"
+      ],
+      "poses": "saddle width"
+    },
+    {
+      "name": "Chamois and skin care",
+      "purpose": "Cut friction and keep bacteria off skin.",
+      "equipment": "Padded cycling shorts, chamois cream if it helps you, a mild moisturising wash",
+      "steps": [
+        "Wear padded cycling shorts next to the skin with no underwear.",
+        "Choose a chamois that fits snugly and has no seams that dig in.",
+        "Put on clean shorts for every ride.",
+        "Apply chamois cream before long rides if it helps you. Patch test on the wrist first.",
+        "Change out of wet shorts immediately after the ride.",
+        "Wash the area gently, dry, moisturise, and let the skin air.",
+        "Wash shorts inside out before wearing again.",
+        "Trim rather than shave.",
+        "If a sore forms, take time off the bike until it heals. A hard, hot lump needs a doctor."
+      ],
+      "dose": "Clean shorts every ride; moisturise daily",
+      "note": "Sources disagree on chamois cream. Burt and McCamey recommend it; Broadbent and Sterling see it as a tool for very long rides only.",
+      "sources": [
+        "https://www.cyclinguk.org/blog/ask-expert-what-can-i-do-about-saddle-sores",
+        "https://www.bikeradar.com/advice/health/how-to-avoid-and-treat-saddle-sores",
+        "https://www.bikeradar.com/advice/fitness-and-training/groin-pain-cycling/",
+        "https://health.osu.edu/wellness/exercise-and-nutrition/cycling-injuries-and-bike-pain"
+      ],
+      "poses": "chamois care"
+    },
+    {
+      "name": "Check saddle height, setback and bar height",
+      "purpose": "Stop the pelvis rocking on a high saddle or tipping forward onto the perineum.",
+      "equipment": "Allen keys, tape measure, plumb line",
+      "steps": [
+        "Sit on the bike with the pedal at the bottom of the stroke. There should be a slight bend in the knee.",
+        "If the hips rock side to side to reach the pedals, lower the saddle.",
+        "With the crank horizontal, the kneecap should sit above the pedal spindle. Drop a plumb line to check.",
+        "Keep the sit bones on the wide rear part of the saddle.",
+        "If numbness persists, raise the bars or shorten the reach.",
+        "Change one variable at a time, ride, then reassess.",
+        "If adjustments do not resolve it, book a professional bike fit."
+      ],
+      "note": "Burt and Broadbent put saddle height first; four sources say raise the bars.",
+      "sources": [
+        "https://www.bikeradar.com/advice/fitness-and-training/groin-pain-cycling/",
+        "https://pelvicpainrehab.com/blog/as-the-bicycle-turns-cycling-and-the-pelvic-floor",
+        "https://www.mainlinehealth.org/blog/spinning-and-pelvic-floor",
+        "https://www.adventurecycling.org/blog/make-it-fit-saddle-adjustments-for-women/",
+        "https://www.cyclinguk.org/blog/ask-expert-what-can-i-do-about-saddle-sores"
+      ],
+      "poses": "saddle height and bars"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chiaramonte et al., Pudendal Neuropathy in Cyclists, A Systematic Review, 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162534",
+      "type": "academic"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Cycling injuries, decoded, Ohio State Wexner Medical Center",
+      "url": "https://health.osu.edu/wellness/exercise-and-nutrition/cycling-injuries-and-bike-pain",
+      "type": "clinic"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Wilber et al., Overuse injuries among recreational cyclists, Int J Sports Med 1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7649713/",
+      "type": "academic"
+    },
+    {
+      "title": "Dettori & Norvell, Non-traumatic bicycle injuries, Sports Med 2006",
+      "url": "https://trid.trb.org/View/798572",
+      "type": "academic"
+    },
+    {
+      "title": "Ask the expert: what can I do about saddle sores? (Cycling UK, Phil Burt)",
+      "url": "https://www.cyclinguk.org/blog/ask-expert-what-can-i-do-about-saddle-sores",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to avoid and treat saddle sores (BikeRadar)",
+      "url": "https://www.bikeradar.com/advice/health/how-to-avoid-and-treat-saddle-sores",
+      "type": "commercial media"
+    },
+    {
+      "title": "Groin pain and cycling (BikeRadar)",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/groin-pain-cycling/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Should you tilt your saddle? (Cycling Weekly, Nicole Oh)",
+      "url": "https://cyclingweekly.com/fitness/bike-fit/should-you-tilt-your-saddle-heres-how-to-find-the-correct-saddle-angle-for-you",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to adjust your saddle angle (BikeRadar)",
+      "url": "https://www.bikeradar.com/advice/sizing-and-fit/how-to-adjust-your-mountain-bike-saddle-angle",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling and your pelvic floor (Cycling Weekly, Krista Jenney)",
+      "url": "https://www.cyclingweekly.com/fitness/cycling-and-your-pelvic-floor-what-every-rider-needs-to-know",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling and the pelvic floor (Pelvic Health and Rehabilitation Center)",
+      "url": "https://pelvicpainrehab.com/blog/as-the-bicycle-turns-cycling-and-the-pelvic-floor",
+      "type": "clinic"
+    },
+    {
+      "title": "Spinning and the pelvic floor (Main Line Health)",
+      "url": "https://www.mainlinehealth.org/blog/spinning-and-pelvic-floor",
+      "type": "clinic"
+    },
+    {
+      "title": "Saddle adjustments for women (Adventure Cycling Association)",
+      "url": "https://www.adventurecycling.org/blog/make-it-fit-saddle-adjustments-for-women/",
+      "type": "independent"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment.",
+  "exercisesHeading": "Five things to change"
+}

@@ -1,0 +1,48 @@
+@font-face { font-family: "Fraunces"; src: url("../fonts/fraunces-v38-latin-300.woff2") format("woff2"); font-weight: 300; }
+@font-face { font-family: "Fraunces"; src: url("../fonts/fraunces-v38-latin-300italic.woff2") format("woff2"); font-weight: 300; font-style: italic; }
+@font-face { font-family: "Switzer"; src: url("../fonts/Switzer-Regular.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Switzer"; src: url("../fonts/Switzer-Medium.woff2") format("woff2"); font-weight: 500; }
+:root { --ink: #1f2a2b; --ink-2: #4a5556; --dim: #7b8587; --hair: rgba(31,42,43,.18); --accent: #1f5f6b; --paper: #f3ecdc; --display: "Fraunces", Georgia, serif; --sans: "Switzer", "Helvetica Neue", Arial, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.top { display: flex; justify-content: space-between; align-items: center; padding: 26px 32px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font: 500 11px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; }
+.brand img { height: 40px; width: auto; display: block; }
+.back { font: 500 11px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); text-decoration: none; }
+.issue { max-width: 980px; margin: 0 auto; padding: 24px 32px 120px; }
+h1 { font: 300 clamp(44px, 6vw, 76px)/1.02 var(--display); letter-spacing: -.015em; margin: 20px 0 18px; }
+.lede { font: 400 17px/1.6 var(--sans); color: var(--ink-2); max-width: 60ch; margin: 0 0 44px; }
+h2 { font: 500 11px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); margin: 0 0 12px; }
+.cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; padding: 26px 0 36px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+.cols p, .cols li { font: 400 14px/1.55 var(--sans); color: var(--ink-2); margin: 0; }
+.cols ul { list-style: none; padding: 0; margin: 0; }
+.cols li { position: relative; padding: 4px 0 4px 14px; }
+.cols li::before { content: ""; position: absolute; left: 0; top: 12px; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+.h-ex { margin-top: 44px; }
+.ex-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 30px; }
+.ex-nav a { font: 400 14px/1.4 var(--sans); color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair); }
+.exercise { padding: 34px 0 30px; border-top: 1px solid var(--hair); }
+.ex-head { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: start; }
+.ex-thumb svg { display: block; }
+.ex-n { font: 500 10px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); margin: 4px 0 10px; }
+h3 { font: 300 32px/1.1 var(--display); letter-spacing: -.01em; margin: 0 0 8px; }
+.ex-purpose { font: 400 15px/1.5 var(--sans); color: var(--ink-2); margin: 0; }
+.ex-meta { font: 400 12.5px/1.4 var(--sans); color: var(--dim); margin: 6px 0 0; }
+.ex-strip { margin: 22px 0 10px; overflow-x: auto; }
+.ex-strip svg { display: block; max-width: 100%; height: auto; }
+.steps { margin: 10px 0 0; padding: 0 0 0 22px; max-width: 62ch; }
+.steps li { font: 400 15px/1.55 var(--sans); color: var(--ink); padding: 4px 0 4px 6px; }
+.steps li::marker { color: var(--accent); font-weight: 500; }
+.dose { font: 400 13px/1.4 var(--sans); color: var(--dim); margin: 10px 0 0 28px; }
+.foot { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--hair); }
+.sources ul { list-style: none; padding: 0; margin: 0; }
+.sources li { font: 400 13px/1.6 var(--sans); color: var(--ink-2); }
+.note { font: 400 12px/1.5 var(--sans); color: var(--dim); font-style: italic; margin-top: 18px; }
+.issue-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--hair); }
+.issue-list a { display: flex; justify-content: space-between; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--hair); text-decoration: none; }
+.issue-list .t { font: 300 28px/1.1 var(--display); } .issue-list .s { font: 500 10px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+@media (max-width: 760px) { .cols { grid-template-columns: 1fr; } .ex-head { grid-template-columns: 1fr; } }
+.fit { list-style: none; padding: 0; margin: 0 0 10px; max-width: 62ch; }
+.fit li { position: relative; padding: 4px 0 4px 14px; font: 400 15px/1.5 var(--sans); color: var(--ink); }
+.fit li::before { content: ""; position: absolute; left: 0; top: 13px; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }

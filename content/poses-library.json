@@ -1,0 +1,3353 @@
+{
+ "glute bridge": [
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "foot": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "On your back, knees bent, feet flat"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     92,
+     128
+    ],
+    "torso": 165,
+    "thigh": 55,
+    "shin": -75,
+    "foot": 0,
+    "ground": 170
+   },
+   "emph": [
+    "torso",
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     92,
+     100
+    ]
+   ],
+   "caption": "Push through the heels, lift the hips"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "foot": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower with control"
+  }
+ ],
+ "single-leg glute bridge": [
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "foot": 0,
+    "thigh2": 70,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "One foot flat, the other leg held out"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     92,
+     128
+    ],
+    "torso": 165,
+    "thigh": 55,
+    "shin": -75,
+    "foot": 0,
+    "thigh2": 40,
+    "shin2": 10,
+    "ground": 170
+   },
+   "emph": [
+    "torso",
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     92,
+     100
+    ]
+   ],
+   "caption": "Lift the hips on one leg"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "foot": 0,
+    "thigh2": 70,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower, keep the pelvis level"
+  }
+ ],
+ "clamshell": [
+  {
+   "base": "side",
+   "over": {
+    "thigh": -40,
+    "shin": 40,
+    "foot": 0,
+    "thigh2": -40,
+    "shin2": 40
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "On your side, knees bent, feet together"
+  },
+  {
+   "base": "side",
+   "over": {
+    "thigh": -40,
+    "shin": 40,
+    "foot": 0,
+    "thigh2": -10,
+    "shin2": 70
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "knee2",
+    [
+     150,
+     110
+    ]
+   ],
+   "caption": "Open the top knee, feet stay together"
+  },
+  {
+   "base": "side",
+   "over": {
+    "thigh": -40,
+    "shin": 40,
+    "foot": 0,
+    "thigh2": -40,
+    "shin2": 40
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Close slowly"
+  }
+ ],
+ "side-lying hip abduction": [
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "foot": -60,
+    "thigh2": 0,
+    "shin2": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "On your side, legs straight"
+  },
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "foot": -60,
+    "thigh2": 25,
+    "shin2": 25
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "ankle2",
+    [
+     180,
+     120
+    ]
+   ],
+   "caption": "Raise the top leg, toes forward"
+  },
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "foot": -60,
+    "thigh2": 0,
+    "shin2": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower slowly"
+  }
+ ],
+ "dead bug": [
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 90,
+    "shin": 0,
+    "foot": -20,
+    "upper": 90,
+    "fore": 90
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "On your back, arms up, knees over hips"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 25,
+    "shin": 10,
+    "foot": -20,
+    "upper": 165,
+    "fore": 165,
+    "thigh2": 90,
+    "shin2": 0
+   },
+   "emph": [
+    "thigh",
+    "upper"
+   ],
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower one leg and the opposite arm"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 90,
+    "shin": 0,
+    "foot": -20,
+    "upper": 90,
+    "fore": 90
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Return, keep the back flat"
+  }
+ ],
+ "bird dog": [
+  {
+   "base": "quadruped",
+   "props": [
+    "floor"
+   ],
+   "caption": "On hands and knees, back flat"
+  },
+  {
+   "base": "quadruped",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "foot": -10,
+    "upper": 180,
+    "fore": 180,
+    "thigh2": -90,
+    "shin2": 0,
+    "upper2": -90,
+    "fore2": -90
+   },
+   "emph": [
+    "thigh",
+    "upper"
+   ],
+   "props": [
+    "floor"
+   ],
+   "caption": "Reach one arm forward and the opposite leg back"
+  },
+  {
+   "base": "quadruped",
+   "props": [
+    "floor"
+   ],
+   "caption": "Return without letting the hips tilt"
+  }
+ ],
+ "hip flexor stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh": 0,
+    "shin": -90,
+    "thigh2": -110,
+    "shin2": 180,
+    "foot2": 180,
+    "upper": -85,
+    "fore": -85
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Kneel on one knee, the other foot forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     110,
+     90
+    ],
+    "thigh": -10,
+    "shin": -100,
+    "thigh2": -120,
+    "shin2": 180,
+    "foot2": 180,
+    "torso": 92,
+    "upper": -85,
+    "fore": -85
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     126,
+     100
+    ]
+   ],
+   "caption": "Tuck the pelvis, shift forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": 0,
+    "shin": -90,
+    "thigh2": -110,
+    "shin2": 180,
+    "foot2": 180,
+    "upper": -85,
+    "fore": -85
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then switch sides"
+  }
+ ],
+ "calf raise": [
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Stand tall, feet under hips"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "foot": 20,
+    "ground": 170
+   },
+   "emph": [
+    "shin",
+    "foot"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     100,
+     74
+    ]
+   ],
+   "caption": "Rise onto the balls of the feet"
+  },
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower slowly"
+  }
+ ],
+ "bent-knee calf raise": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -80,
+    "shin": -100
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Knees softly bent"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -80,
+    "shin": -100,
+    "foot": 20
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     100,
+     74
+    ]
+   ],
+   "caption": "Rise onto the toes, knees stay bent"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -80,
+    "shin": -100
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower slowly"
+  }
+ ],
+ "calf stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     96,
+     90
+    ],
+    "torso": 80,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -110,
+    "shin": -110,
+    "thigh2": -70,
+    "shin2": -100
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hands on the wall, one leg back"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -115,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back heel down, lean in"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -100,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Bend the back knee for the lower calf"
+  }
+ ],
+ "ankle dorsiflexion wall": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     120,
+     90
+    ],
+    "thigh": -100,
+    "shin": -90,
+    "thigh2": -75,
+    "shin2": -95
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "One foot a hand's width from the wall"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     124,
+     90
+    ],
+    "thigh": -100,
+    "shin": -90,
+    "thigh2": -75,
+    "shin2": -70
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "arrow": [
+    "knee2",
+    [
+     176,
+     110
+    ]
+   ],
+   "caption": "Drive the knee to the wall, heel down"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     120,
+     90
+    ],
+    "thigh": -100,
+    "shin": -90,
+    "thigh2": -75,
+    "shin2": -95
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back and repeat"
+  }
+ ],
+ "chin tuck": [
+  {
+   "base": "sit",
+   "over": {
+    "head": 80
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit tall, head forward of the shoulders"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "head": 98
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "head",
+    [
+     86,
+     40
+    ]
+   ],
+   "caption": "Draw the chin straight back"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "head": 92
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then release"
+  }
+ ],
+ "thoracic extension roller": [
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "torso": 160,
+    "thigh": 60,
+    "shin": -60,
+    "upper": 120,
+    "fore": 150,
+    "head": 160
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      56,
+      161
+     ]
+    }
+   ],
+   "caption": "Roller under the mid back, hands behind the head"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "torso": 175,
+    "thigh": 60,
+    "shin": -60,
+    "upper": 120,
+    "fore": 150,
+    "head": 200
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor",
+    {
+     "roller": [
+      56,
+      161
+     ]
+    }
+   ],
+   "arrow": [
+    "head",
+    [
+     172,
+     150
+    ]
+   ],
+   "caption": "Arch back over the roller"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "torso": 160,
+    "thigh": 60,
+    "shin": -60,
+    "upper": 120,
+    "fore": 150,
+    "head": 160
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      56,
+      161
+     ]
+    }
+   ],
+   "caption": "Return, move the roller a little"
+  }
+ ],
+ "cat camel": [
+  {
+   "base": "quadruped",
+   "props": [
+    "floor"
+   ],
+   "caption": "On hands and knees"
+  },
+  {
+   "base": "quadruped",
+   "over": {
+    "torso": 168,
+    "head": 200
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    [
+     120,
+     70
+    ],
+    [
+     120,
+     56
+    ]
+   ],
+   "caption": "Round the back up"
+  },
+  {
+   "base": "quadruped",
+   "over": {
+    "torso": 190,
+    "head": 160
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    [
+     120,
+     90
+    ],
+    [
+     120,
+     104
+    ]
+   ],
+   "caption": "Let it sag, look forward"
+  }
+ ],
+ "hamstring stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh2": -60,
+    "shin2": -60,
+    "foot2": 20,
+    "torso": 90
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      120,
+      126,
+      50,
+      44
+     ]
+    }
+   ],
+   "caption": "Heel on a low step, leg straight"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh2": -60,
+    "shin2": -60,
+    "foot2": 20,
+    "torso": 60,
+    "head": 60
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    {
+     "box": [
+      120,
+      126,
+      50,
+      44
+     ]
+    }
+   ],
+   "arrow": [
+    "shoulder",
+    [
+     140,
+     60
+    ]
+   ],
+   "caption": "Hinge forward from the hips, back flat"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh2": -60,
+    "shin2": -60,
+    "foot2": 20,
+    "torso": 90
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      120,
+      126,
+      50,
+      44
+     ]
+    }
+   ],
+   "caption": "Hold, then stand"
+  }
+ ],
+ "quad stretch": [
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Stand, hold a wall if needed"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -96,
+    "shin": 112,
+    "foot": 112,
+    "thigh2": -90,
+    "shin2": -90,
+    "foot2": 0,
+    "upper": -112,
+    "fore": -98,
+    "groundBy": "leg2"
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "caption": "Bring the heel to the glute, knees together"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -100,
+    "shin": 112,
+    "foot": 112,
+    "thigh2": -90,
+    "shin2": -90,
+    "foot2": 0,
+    "upper": -112,
+    "fore": -98,
+    "hip": [
+     104,
+     90
+    ],
+    "groundBy": "leg2"
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     116,
+     100
+    ]
+   ],
+   "caption": "Tuck the pelvis, hold"
+  }
+ ],
+ "piriformis stretch": [
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "thigh2": 100,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "On your back, one ankle over the other knee"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 80,
+    "shin": -40,
+    "thigh2": 115,
+    "shin2": 30,
+    "upper": 110,
+    "fore": 70
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "knee",
+    [
+     110,
+     90
+    ]
+   ],
+   "caption": "Pull the lower thigh toward you"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "thigh2": 100,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then switch"
+  }
+ ],
+ "foam roll it band": [
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "upper": 120,
+    "fore": 60,
+    "thigh2": 30,
+    "shin2": -30
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      118,
+      160
+     ]
+    }
+   ],
+   "caption": "On your side, roller under the outer thigh"
+  },
+  {
+   "base": "side",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "thigh": 0,
+    "shin": 0,
+    "upper": 120,
+    "fore": 60,
+    "thigh2": 30,
+    "shin2": -30
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    {
+     "roller": [
+      118,
+      160
+     ]
+    }
+   ],
+   "arrow": [
+    [
+     100,
+     120
+    ],
+    [
+     70,
+     120
+    ]
+   ],
+   "caption": "Roll slowly from hip to knee"
+  },
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "upper": 120,
+    "fore": 60,
+    "thigh2": 30,
+    "shin2": -30
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      118,
+      160
+     ]
+    }
+   ],
+   "caption": "Pause on tender spots"
+  }
+ ],
+ "single-leg romanian deadlift": [
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Stand on one leg, knee soft"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "torso": 15,
+    "head": 15,
+    "thigh": -95,
+    "shin": -88,
+    "thigh2": 165,
+    "shin2": 165,
+    "foot2": 165,
+    "upper": -80,
+    "fore": -80
+   },
+   "emph": [
+    "torso",
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "shoulder",
+    [
+     150,
+     90
+    ]
+   ],
+   "caption": "Hinge at the hip, back leg lifts straight"
+  },
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Drive the hip forward to stand"
+  }
+ ],
+ "step-down": [
+  {
+   "base": "stand",
+   "over": {
+    "ground": 144,
+    "thigh2": -100,
+    "shin2": -90
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "caption": "Stand on the step on one leg"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "ground": 144,
+    "thigh": -72,
+    "shin": -104,
+    "thigh2": -96,
+    "shin2": -84
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "arrow": [
+    "ankle2",
+    [
+     132,
+     168
+    ]
+   ],
+   "caption": "Lower the other heel toward the floor"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "ground": 144,
+    "thigh2": -100,
+    "shin2": -90
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "caption": "Push back up"
+  }
+ ],
+ "terminal knee extension": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -92,
+    "shin": -70
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    {
+     "band": [
+      "knee",
+      [
+       176,
+       70
+      ]
+     ]
+    }
+   ],
+   "caption": "Band behind the knee, knee soft"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -90,
+    "shin": -90
+   },
+   "emph": [
+    "shin",
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    {
+     "band": [
+      "knee",
+      [
+       176,
+       70
+      ]
+     ]
+    }
+   ],
+   "arrow": [
+    "knee",
+    [
+     92,
+     108
+    ]
+   ],
+   "caption": "Straighten against the band"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -92,
+    "shin": -70
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    {
+     "band": [
+      "knee",
+      [
+       176,
+       70
+      ]
+     ]
+    }
+   ],
+   "caption": "Let the knee soften again"
+  }
+ ],
+ "wall squat": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     150,
+     90
+    ],
+    "torso": 90,
+    "upper": -90,
+    "fore": -90
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back against the wall, feet forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     150,
+     112
+    ],
+    "torso": 90,
+    "thigh": -170,
+    "shin": -90,
+    "upper": -90,
+    "fore": -90
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "arrow": [
+    "hip",
+    [
+     150,
+     126
+    ]
+   ],
+   "caption": "Slide down until the thighs are level"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     150,
+     90
+    ],
+    "torso": 90,
+    "upper": -90,
+    "fore": -90
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hold, then slide up"
+  }
+ ],
+ "scapular retraction band": [
+  {
+   "base": "stand",
+   "over": {
+    "upper": -10,
+    "fore": 0
+   },
+   "props": [
+    "floor",
+    {
+     "band": [
+      "hand",
+      [
+       190,
+       86
+      ]
+     ]
+    }
+   ],
+   "caption": "Band in front, arms out"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "upper": -60,
+    "fore": -20
+   },
+   "emph": [
+    "upper",
+    "torso"
+   ],
+   "props": [
+    "floor",
+    {
+     "band": [
+      "hand",
+      [
+       190,
+       86
+      ]
+     ]
+    }
+   ],
+   "arrow": [
+    "hand",
+    [
+     92,
+     110
+    ]
+   ],
+   "caption": "Pull the elbows back, squeeze the blades"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "upper": -10,
+    "fore": 0
+   },
+   "props": [
+    "floor",
+    {
+     "band": [
+      "hand",
+      [
+       190,
+       86
+      ]
+     ]
+    }
+   ],
+   "caption": "Return slowly"
+  }
+ ],
+ "wall angel": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     160,
+     90
+    ],
+    "upper": 170,
+    "fore": 90
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back and arms against the wall"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     160,
+     90
+    ],
+    "upper": 120,
+    "fore": 100
+   },
+   "emph": [
+    "upper"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "arrow": [
+    "hand",
+    [
+     150,
+     20
+    ]
+   ],
+   "caption": "Slide the arms up, keep contact"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     160,
+     90
+    ],
+    "upper": 170,
+    "fore": 90
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Slide back down"
+  }
+ ],
+ "nerve glide ulnar": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Arm out to the side, palm up"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 20,
+    "fore": 120
+   },
+   "emph": [
+    "fore"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hand",
+    [
+     128,
+     40
+    ]
+   ],
+   "caption": "Bend the elbow, bring the hand toward the ear"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Straighten again, gently"
+  }
+ ],
+ "wrist extensor stretch": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Arm straight ahead, palm down"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0,
+    "upper2": 10,
+    "fore2": -60
+   },
+   "emph": [
+    "fore"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hand",
+    [
+     168,
+     110
+    ]
+   ],
+   "caption": "Pull the fingers down with the other hand"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then release"
+  }
+ ],
+ "toe spread": [
+  {
+   "base": "sit",
+   "over": {
+    "foot": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit, foot flat"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "foot": 12
+   },
+   "emph": [
+    "foot"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "toe",
+    [
+     150,
+     150
+    ]
+   ],
+   "caption": "Spread and lift the toes"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "foot": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Set them down"
+  }
+ ],
+ "plank": [
+  {
+   "base": "prone",
+   "over": {
+    "torso": 180,
+    "upper": 120,
+    "fore": 180,
+    "foot": -70,
+    "groundBy": "hip",
+    "ground": 176
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Forearms down, legs out"
+  },
+  {
+   "base": "prone",
+   "over": {
+    "torso": 176,
+    "upper": 125,
+    "fore": 180,
+    "foot": -70,
+    "groundBy": "hip",
+    "ground": 150
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "caption": "Lift into a straight line, hips level"
+  },
+  {
+   "base": "prone",
+   "over": {
+    "torso": 176,
+    "upper": 125,
+    "fore": 180,
+    "foot": -70,
+    "groundBy": "hip",
+    "ground": 150
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, breathe"
+  }
+ ],
+ "standing out of the saddle": [
+  {
+   "base": "sit",
+   "over": {
+    "hip": [
+     90,
+     100
+    ],
+    "torso": 70,
+    "thigh": -40,
+    "shin": -100,
+    "upper": -20,
+    "fore": -40
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Seated, hands on the bars"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     96,
+     80
+    ],
+    "torso": 70,
+    "thigh": -70,
+    "shin": -95,
+    "upper": -30,
+    "fore": -40
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     96,
+     60
+    ]
+   ],
+   "caption": "Stand on the pedals for a few strokes"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "hip": [
+     90,
+     100
+    ],
+    "torso": 70,
+    "thigh": -40,
+    "shin": -100,
+    "upper": -20,
+    "fore": -40
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit back down, weight on the sit bones"
+  }
+ ],
+ "standing it band stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh2": -80,
+    "shin2": -90,
+    "ground": 170
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Stand side-on to a wall, hand on it"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     118,
+     90
+    ],
+    "thigh": -100,
+    "shin": -90,
+    "thigh2": -80,
+    "shin2": -95,
+    "torso": 100,
+    "upper": -170,
+    "fore": -170
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "arrow": [
+    "hip",
+    [
+     132,
+     100
+    ]
+   ],
+   "caption": "Cross the near leg behind, push the hip to the wall"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh2": -80,
+    "shin2": -90,
+    "ground": 170
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hold, then switch sides"
+  }
+ ],
+ "banded lateral walk": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -80,
+    "shin": -100,
+    "thigh2": -100,
+    "shin2": -80
+   },
+   "props": [
+    "floor",
+    {
+     "band": [
+      "ankle",
+      "ankle2"
+     ]
+    }
+   ],
+   "caption": "Band above the knees or ankles, knees soft"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -65,
+    "shin": -110,
+    "thigh2": -115,
+    "shin2": -70
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    {
+     "band": [
+      "ankle",
+      "ankle2"
+     ]
+    }
+   ],
+   "arrow": [
+    "ankle",
+    [
+     60,
+     166
+    ]
+   ],
+   "caption": "Step sideways against the band"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": -80,
+    "shin": -100,
+    "thigh2": -100,
+    "shin2": -80
+   },
+   "props": [
+    "floor",
+    {
+     "band": [
+      "ankle",
+      "ankle2"
+     ]
+    }
+   ],
+   "caption": "Bring the trailing foot in, stay low"
+  }
+ ],
+ "upper trapezius stretch": [
+  {
+   "base": "sit",
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit tall, shoulders down"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "head": 120,
+    "upper2": -20,
+    "fore2": -150
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "head",
+    [
+     70,
+     36
+    ]
+   ],
+   "caption": "Tilt the ear toward one shoulder, hand assists"
+  },
+  {
+   "base": "sit",
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, return, repeat the other side"
+  }
+ ],
+ "neck rotation": [
+  {
+   "base": "sit",
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit tall, chin level"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "head": 70
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "head",
+    [
+     120,
+     36
+    ]
+   ],
+   "caption": "Turn the head slowly to one side"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "head": 114
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "head",
+    [
+     72,
+     36
+    ]
+   ],
+   "caption": "Then to the other"
+  }
+ ],
+ "median nerve glide": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Arm out to the side, palm up"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0,
+    "head": 120
+   },
+   "emph": [
+    "fore"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hand",
+    [
+     180,
+     96
+    ]
+   ],
+   "caption": "Extend the wrist, tilt the head away"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0,
+    "head": 70
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Tilt the head toward the arm, release"
+  }
+ ],
+ "wrist flexor stretch": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Arm straight ahead, palm up"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0,
+    "upper2": 10,
+    "fore2": -60
+   },
+   "emph": [
+    "fore"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hand",
+    [
+     168,
+     110
+    ]
+   ],
+   "caption": "Pull the fingers down and back"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then release"
+  }
+ ],
+ "grip strengthening": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": -30,
+    "fore": 10
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Soft ball in the hand, forearm supported"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": -30,
+    "fore": 10
+   },
+   "emph": [
+    "fore"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hand",
+    [
+     140,
+     100
+    ]
+   ],
+   "caption": "Squeeze and hold"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": -30,
+    "fore": 10
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Release slowly"
+  }
+ ],
+ "eccentric heel drop": [
+  {
+   "base": "stand",
+   "over": {
+    "foot": 20,
+    "ground": 144
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "caption": "Balls of the feet on a step, rise up"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "foot": -18,
+    "ground": 144
+   },
+   "emph": [
+    "shin",
+    "foot"
+   ],
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "arrow": [
+    "ankle",
+    [
+     118,
+     170
+    ]
+   ],
+   "caption": "Lower one heel below the step, slowly"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "foot": 20,
+    "ground": 144,
+    "thigh2": -100,
+    "shin2": -90
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "caption": "Use the other leg to rise again"
+  }
+ ],
+ "isometric heel hold": [
+  {
+   "base": "stand",
+   "over": {
+    "ground": 144
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "caption": "Balls of the feet on a step"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "foot": 20,
+    "ground": 144
+   },
+   "emph": [
+    "shin",
+    "foot"
+   ],
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "arrow": [
+    "hip",
+    [
+     100,
+     70
+    ]
+   ],
+   "caption": "Rise and hold at the top"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "ground": 144
+   },
+   "props": [
+    "floor",
+    {
+     "box": [
+      66,
+      144,
+      60,
+      26
+     ]
+    }
+   ],
+   "caption": "Lower slowly"
+  }
+ ],
+ "plantar fascia stretch": [
+  {
+   "base": "sit",
+   "over": {
+    "thigh": 10,
+    "shin": -60,
+    "foot": -30,
+    "thigh2": 0,
+    "shin2": -90
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit, one ankle on the other knee"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "thigh": 10,
+    "shin": -60,
+    "foot": 10,
+    "thigh2": 0,
+    "shin2": -90,
+    "upper": -50,
+    "fore": -100
+   },
+   "emph": [
+    "foot"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "toe",
+    [
+     140,
+     96
+    ]
+   ],
+   "caption": "Pull the toes back toward the shin"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "thigh": 10,
+    "shin": -60,
+    "foot": -30,
+    "thigh2": 0,
+    "shin2": -90
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then release"
+  }
+ ],
+ "towel scrunch": [
+  {
+   "base": "sit",
+   "props": [
+    "floor",
+    {
+     "box": [
+      112,
+      166,
+      60,
+      4
+     ]
+    }
+   ],
+   "caption": "Sit, foot flat on a towel"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "foot": -12
+   },
+   "emph": [
+    "foot"
+   ],
+   "props": [
+    "floor",
+    {
+     "box": [
+      112,
+      166,
+      40,
+      4
+     ]
+    }
+   ],
+   "arrow": [
+    "toe",
+    [
+     128,
+     166
+    ]
+   ],
+   "caption": "Curl the toes to drag the towel in"
+  },
+  {
+   "base": "sit",
+   "props": [
+    "floor",
+    {
+     "box": [
+      112,
+      166,
+      60,
+      4
+     ]
+    }
+   ],
+   "caption": "Spread the towel and repeat"
+  }
+ ],
+ "arch lift": [
+  {
+   "base": "sit",
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit, foot flat, toes relaxed"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "foot": 6
+   },
+   "emph": [
+    "foot"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    [
+     136,
+     170
+    ],
+    [
+     136,
+     160
+    ]
+   ],
+   "caption": "Draw the ball of the foot toward the heel, arch rises"
+  },
+  {
+   "base": "sit",
+   "props": [
+    "floor"
+   ],
+   "caption": "Relax the foot"
+  }
+ ],
+ "shoulder blade squeeze": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": -80,
+    "fore": -90
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Sit or stand tall, arms at the sides"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": -100,
+    "fore": -110,
+    "torso": 94
+   },
+   "emph": [
+    "upper",
+    "torso"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "elbow",
+    [
+     70,
+     90
+    ]
+   ],
+   "caption": "Draw the shoulder blades back and down"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": -80,
+    "fore": -90
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then relax"
+  }
+ ],
+ "foam roll lateral thigh": [
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "upper": 120,
+    "fore": 60,
+    "thigh2": 30,
+    "shin2": -30
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      118,
+      160
+     ]
+    }
+   ],
+   "caption": "On your side, roller under the outer thigh"
+  },
+  {
+   "base": "side",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "thigh": 0,
+    "shin": 0,
+    "upper": 120,
+    "fore": 60,
+    "thigh2": 30,
+    "shin2": -30
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    {
+     "roller": [
+      118,
+      160
+     ]
+    }
+   ],
+   "arrow": [
+    [
+     100,
+     120
+    ],
+    [
+     70,
+     120
+    ]
+   ],
+   "caption": "Roll slowly from hip to knee"
+  },
+  {
+   "base": "side",
+   "over": {
+    "thigh": 0,
+    "shin": 0,
+    "upper": 120,
+    "fore": 60,
+    "thigh2": 30,
+    "shin2": -30
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      118,
+      160
+     ]
+    }
+   ],
+   "caption": "Pause on tender spots"
+  }
+ ],
+ "figure-4 stretch": [
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "thigh2": 100,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "On your back, one ankle over the other knee"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 80,
+    "shin": -40,
+    "thigh2": 115,
+    "shin2": 30,
+    "upper": 110,
+    "fore": 70
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "knee",
+    [
+     110,
+     90
+    ]
+   ],
+   "caption": "Pull the lower thigh toward you"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "thigh2": 100,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then switch"
+  }
+ ],
+ "wall squat ball squeeze": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     150,
+     90
+    ],
+    "torso": 90,
+    "upper": -90,
+    "fore": -90
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back against the wall, feet forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     150,
+     112
+    ],
+    "torso": 90,
+    "thigh": -170,
+    "shin": -90,
+    "upper": -90,
+    "fore": -90
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "arrow": [
+    "hip",
+    [
+     150,
+     126
+    ]
+   ],
+   "caption": "Slide down until the thighs are level"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     150,
+     90
+    ],
+    "torso": 90,
+    "upper": -90,
+    "fore": -90
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hold, then slide up"
+  }
+ ],
+ "two-leg to single-leg heel raise": [
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Stand tall, feet under hips"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "foot": 20,
+    "ground": 170
+   },
+   "emph": [
+    "shin",
+    "foot"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     100,
+     74
+    ]
+   ],
+   "caption": "Rise onto the balls of the feet"
+  },
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower slowly"
+  }
+ ],
+ "heel raise slow lower": [
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Stand tall, feet under hips"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "foot": 20,
+    "ground": 170
+   },
+   "emph": [
+    "shin",
+    "foot"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     100,
+     74
+    ]
+   ],
+   "caption": "Rise onto the balls of the feet"
+  },
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower slowly"
+  }
+ ],
+ "gastrocnemius stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     96,
+     90
+    ],
+    "torso": 80,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -110,
+    "shin": -110,
+    "thigh2": -70,
+    "shin2": -100
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hands on the wall, one leg back"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -115,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back heel down, lean in"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -100,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Bend the back knee for the lower calf"
+  }
+ ],
+ "soleus stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     96,
+     90
+    ],
+    "torso": 80,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -110,
+    "shin": -110,
+    "thigh2": -70,
+    "shin2": -100
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hands on the wall, one leg back"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -100,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Bend the back knee for the lower calf"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -100,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Bend the back knee for the lower calf"
+  }
+ ],
+ "standing calf stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     96,
+     90
+    ],
+    "torso": 80,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -110,
+    "shin": -110,
+    "thigh2": -70,
+    "shin2": -100
+   },
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Hands on the wall, one leg back"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -115,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Back heel down, lean in"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     104,
+     90
+    ],
+    "torso": 78,
+    "upper": 0,
+    "fore": 0,
+    "thigh": -115,
+    "shin": -100,
+    "thigh2": -60,
+    "shin2": -105
+   },
+   "emph": [
+    "shin"
+   ],
+   "props": [
+    "floor",
+    "wall"
+   ],
+   "caption": "Bend the back knee for the lower calf"
+  }
+ ],
+ "ulnar nerve glide": [
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Arm out to the side, palm up"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 20,
+    "fore": 120
+   },
+   "emph": [
+    "fore"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hand",
+    [
+     128,
+     40
+    ]
+   ],
+   "caption": "Bend the elbow, bring the hand toward the ear"
+  },
+  {
+   "base": "sit",
+   "over": {
+    "upper": 0,
+    "fore": 0
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Straighten again, gently"
+  }
+ ],
+ "thoracic extension foam roller": [
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "torso": 160,
+    "thigh": 60,
+    "shin": -60,
+    "upper": 120,
+    "fore": 150,
+    "head": 160
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      56,
+      161
+     ]
+    }
+   ],
+   "caption": "Roller under the mid back, hands behind the head"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "torso": 175,
+    "thigh": 60,
+    "shin": -60,
+    "upper": 120,
+    "fore": 150,
+    "head": 200
+   },
+   "emph": [
+    "torso"
+   ],
+   "props": [
+    "floor",
+    {
+     "roller": [
+      56,
+      161
+     ]
+    }
+   ],
+   "arrow": [
+    "head",
+    [
+     172,
+     150
+    ]
+   ],
+   "caption": "Arch back over the roller"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     80,
+     150
+    ],
+    "torso": 160,
+    "thigh": 60,
+    "shin": -60,
+    "upper": 120,
+    "fore": 150,
+    "head": 160
+   },
+   "props": [
+    "floor",
+    {
+     "roller": [
+      56,
+      161
+     ]
+    }
+   ],
+   "caption": "Return, move the roller a little"
+  }
+ ],
+ "kneeling hip flexor stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh": 0,
+    "shin": -90,
+    "thigh2": -110,
+    "shin2": 180,
+    "foot2": 180,
+    "upper": -85,
+    "fore": -85
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Kneel on one knee, the other foot forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     110,
+     90
+    ],
+    "thigh": -10,
+    "shin": -100,
+    "thigh2": -120,
+    "shin2": 180,
+    "foot2": 180,
+    "torso": 92,
+    "upper": -85,
+    "fore": -85
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     126,
+     100
+    ]
+   ],
+   "caption": "Tuck the pelvis, shift forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": 0,
+    "shin": -90,
+    "thigh2": -110,
+    "shin2": 180,
+    "foot2": 180,
+    "upper": -85,
+    "fore": -85
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then switch sides"
+  }
+ ],
+ "half-kneeling hip flexor stretch": [
+  {
+   "base": "stand",
+   "over": {
+    "thigh": 0,
+    "shin": -90,
+    "thigh2": -110,
+    "shin2": 180,
+    "foot2": 180,
+    "upper": -85,
+    "fore": -85
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Kneel on one knee, the other foot forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "hip": [
+     110,
+     90
+    ],
+    "thigh": -10,
+    "shin": -100,
+    "thigh2": -120,
+    "shin2": 180,
+    "foot2": 180,
+    "torso": 92,
+    "upper": -85,
+    "fore": -85
+   },
+   "emph": [
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     126,
+     100
+    ]
+   ],
+   "caption": "Tuck the pelvis, shift forward"
+  },
+  {
+   "base": "stand",
+   "over": {
+    "thigh": 0,
+    "shin": -90,
+    "thigh2": -110,
+    "shin2": 180,
+    "foot2": 180,
+    "upper": -85,
+    "fore": -85
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Hold, then switch sides"
+  }
+ ],
+ "glute bridge to single leg": [
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "foot": 0,
+    "thigh2": 70,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "One foot flat, the other leg held out"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "hip": [
+     92,
+     128
+    ],
+    "torso": 165,
+    "thigh": 55,
+    "shin": -75,
+    "foot": 0,
+    "thigh2": 40,
+    "shin2": 10,
+    "ground": 170
+   },
+   "emph": [
+    "torso",
+    "thigh"
+   ],
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    "hip",
+    [
+     92,
+     100
+    ]
+   ],
+   "caption": "Lift the hips on one leg"
+  },
+  {
+   "base": "supine",
+   "over": {
+    "thigh": 60,
+    "shin": -60,
+    "foot": 0,
+    "thigh2": 70,
+    "shin2": 20
+   },
+   "props": [
+    "floor"
+   ],
+   "caption": "Lower, keep the pelvis level"
+  }
+ ],
+ "saddle tilt": [
+  {
+   "bike": {
+    "emph": "saddle",
+    "tilt": -14,
+    "level": true
+   },
+   "caption": "Nose-up presses into the perineum"
+  },
+  {
+   "bike": {
+    "emph": "saddle",
+    "tilt": 0,
+    "level": true
+   },
+   "caption": "Start level, book along the saddle"
+  },
+  {
+   "bike": {
+    "emph": "saddle",
+    "tilt": 5,
+    "level": true
+   },
+   "arrow": [
+    [
+     92,
+     54
+    ],
+    [
+     100,
+     66
+    ]
+   ],
+   "caption": "Nose down 1 degree at a time, within 2.5"
+  }
+ ],
+ "saddle width": [
+  {
+   "bike": {
+    "emph": "saddle"
+   },
+   "caption": "Sit bones on the wide rear of the saddle"
+  },
+  {
+   "bike": {
+    "emph": "saddle"
+   },
+   "arrow": [
+    [
+     62,
+     58
+    ],
+    [
+     94,
+     58
+    ]
+   ],
+   "caption": "Width matched to the sit-bone measurement"
+  },
+  {
+   "bike": {
+    "emph": "saddle"
+   },
+   "caption": "Same model on every bike once it works"
+  }
+ ],
+ "chamois care": [
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Clean padded shorts, no underwear"
+  },
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "arrow": [
+    [
+     100,
+     110
+    ],
+    [
+     130,
+     110
+    ]
+   ],
+   "caption": "Out of wet shorts straight after the ride"
+  },
+  {
+   "base": "stand",
+   "props": [
+    "floor"
+   ],
+   "caption": "Wash, dry, moisturise, let the skin air"
+  }
+ ],
+ "saddle height and bars": [
+  {
+   "bike": {
+    "emph": "seatpost"
+   },
+   "arrow": [
+    [
+     70,
+     70
+    ],
+    [
+     70,
+     50
+    ]
+   ],
+   "caption": "Slight knee bend at the bottom of the stroke"
+  },
+  {
+   "bike": {
+    "emph": "saddle",
+    "plumb": true
+   },
+   "caption": "Kneecap above the pedal spindle, crank level"
+  },
+  {
+   "bike": {
+    "emph": "bars"
+   },
+   "arrow": [
+    [
+     150,
+     66
+    ],
+    [
+     150,
+     46
+    ]
+   ],
+   "caption": "Raise the bars if numbness persists"
+  }
+ ]
+}

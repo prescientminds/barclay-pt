@@ -1,0 +1,227 @@
+{
+  "slug": "anterior-knee-pain",
+  "name": "Anterior knee pain",
+  "area": "Knee",
+  "summary": "Pain at the front of the knee, under or around the kneecap, and the most common cycling overuse complaint. On the bike it comes from a saddle set too low or too far forward, cleats that let the knee track off line, and training load that rises too fast.",
+  "structures": "The joint between the kneecap and the thigh bone (patellofemoral joint) and the cartilage behind the kneecap. A weak or late-firing inner quad (vastus medialis), a tight outer quad and IT band, and weak glutes let the knee drift inward or outward under load.",
+  "signs": [
+    "A vague ache under or around the kneecap during or after riding",
+    "Worse on climbs or in big gears",
+    "The knee tracks inward or outward through the pedal stroke",
+    "Scans usually show little structural change"
+  ],
+  "causes": [
+    "Saddle too low",
+    "Saddle too far forward",
+    "Cleat position, angle or float that pulls the knee inward or outward",
+    "Stance width, crank length or frame size that does not fit the rider",
+    "Hard gears at low cadence, long climbs",
+    "Rapid rise in volume, intensity or frequency, or a return after time off"
+  ],
+  "exercises": [
+    {
+      "name": "Quadriceps stretch",
+      "purpose": "Lengthens the quadriceps and the tissue on the front and outer side of the kneecap before strengthening work.",
+      "equipment": "Chair or wall for balance (optional); towel if the prone version is used.",
+      "poses": "quad stretch",
+      "steps": [
+        "Stand, holding a chair, counter or wall for balance if needed.",
+        "Bend the affected knee and grab the front of the foot or ankle with the hand on the same side.",
+        "Keep the knees together and pull the heel toward the buttock until a gentle stretch is felt in the front of the hip and thigh. Keep the knee pointing straight down.",
+        "Hold 15 to 30 seconds.",
+        "Release and repeat, then switch legs."
+      ],
+      "dose": "Hold 15 to 30 seconds, 2 to 4 repetitions per leg.",
+      "note": "Sources differ on position: standing is most common; CUH uses prone with a towel around the ankle, BikeRadar side-lying along the edge of a bed.",
+      "sources": [
+        "https://myhealth.alberta.ca/health/AfterCareInformation/pages/conditions.aspx?hwid=bo1601",
+        "https://health.clevelandclinic.org/exercises-for-patellofemoral-pain-syndrome-pfps",
+        "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella",
+        "https://www.active.com/cycling/articles/4-ways-to-fix-anterior-knee-pain-from-cycling",
+        "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/"
+      ]
+    },
+    {
+      "name": "Step-down",
+      "purpose": "Loads the quadriceps and hip while the knee bends under control, with the kneecap kept in line.",
+      "equipment": "A step.",
+      "poses": "step-down",
+      "steps": [
+        "Stand on one foot on a step, facing away from the step, with the other leg free.",
+        "Lower the free leg toward the floor until the toe or heel taps.",
+        "Keep the hips level and the back straight; bend only at the knee.",
+        "Keep the middle of the kneecap over the second toe.",
+        "Push back up to the start."
+      ],
+      "dose": "Start with 10 repetitions on each leg and increase as strength improves.",
+      "sources": [
+        "https://www.active.com/cycling/articles/4-ways-to-fix-anterior-knee-pain-from-cycling",
+        "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella",
+        "https://www.medbridge.com/blog/5-tips-for-managing-patellofemoral-pain"
+      ]
+    },
+    {
+      "name": "Wall squat with ball squeeze",
+      "purpose": "Strengthens the quadriceps, especially the VMO, in a shallow knee range that the kneecap tolerates.",
+      "equipment": "Wall; ball about soccer-ball size or a towel.",
+      "poses": "wall squat ball squeeze",
+      "steps": [
+        "Stand with the back against a wall, feet shoulder-width apart and about 30 cm (12 inches) from the wall.",
+        "Place a ball or rolled towel between the knees (optional).",
+        "Slide slowly down the wall until the knees are bent about 20 to 30 degrees.",
+        "Squeeze the ball between the knees to tighten the thigh muscles. Hold about 10 seconds.",
+        "Slide back up, release, and rest up to 10 seconds.",
+        "Repeat 8 to 12 times."
+      ],
+      "dose": "10-second hold, 8 to 12 repetitions.",
+      "note": "Depth disagrees: Alberta stops at 20 to 30 degrees, Cleveland at about 45 degrees, CUH goes to right angles; most sources stay at or above 45 degrees of knee bend.",
+      "sources": [
+        "https://myhealth.alberta.ca/health/AfterCareInformation/pages/conditions.aspx?hwid=bo1601",
+        "https://health.clevelandclinic.org/exercises-for-patellofemoral-pain-syndrome-pfps",
+        "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella",
+        "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+        "https://www.physio-pedia.com/Cyclist%27s_Knee"
+      ]
+    },
+    {
+      "name": "Clamshell",
+      "purpose": "Strengthens the gluteus medius and hip external rotators so the knee stops drifting inward on the pedal stroke.",
+      "equipment": "Mat; optional resistance band above the knees.",
+      "poses": "clamshell",
+      "steps": [
+        "Lie on your side on a mat with legs stacked and knees bent to about 45 degrees.",
+        "Keep the feet together and lift the top knee so it points up. Do not let the pelvis roll back.",
+        "Hold 5 seconds.",
+        "Lower slowly.",
+        "Complete 15 repetitions, then switch sides."
+      ],
+      "dose": "5-second hold, 15 repetitions per side.",
+      "sources": [
+        "https://health.clevelandclinic.org/exercises-for-patellofemoral-pain-syndrome-pfps",
+        "https://www.medbridge.com/blog/5-tips-for-managing-patellofemoral-pain",
+        "https://www.physio-pedia.com/Cyclist%27s_Knee",
+        "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain"
+      ]
+    },
+    {
+      "name": "Side-lying hip abduction",
+      "purpose": "Strengthens the gluteus medius for pelvic and knee control.",
+      "equipment": "Floor or mat; optional ankle weight or band.",
+      "poses": "side-lying hip abduction",
+      "steps": [
+        "Lie on your side with the legs stacked and straight; rest the head on the bottom arm.",
+        "Keeping the top leg straight, lift it slowly to about 6 to 8 inches, keeping the hip stacked and not rolling back.",
+        "Hold 5 seconds.",
+        "Lower slowly.",
+        "Complete the repetitions, then switch sides."
+      ],
+      "dose": "10 repetitions per side; progress to 2 to 3 sets of 10 to 12, adding ankle weights or a band around the shins.",
+      "note": "UMM Health bends the bottom knee; Carepatron, BikeRadar and Cycling Magazine keep both legs straight; Medbridge adds external rotation.",
+      "sources": [
+        "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+        "https://www.medbridge.com/blog/5-tips-for-managing-patellofemoral-pain",
+        "https://www.active.com/cycling/articles/kneecap-pain-in-cyclists-why-it-happens-how-you-can-fix-it?page=2",
+        "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+        "https://www.physio-pedia.com/Cyclist%27s_Knee"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nicole Oh, Your definitive guide to knee pain and cycling, Cycling Weekly",
+      "url": "https://cyclingweekly.com/fitness/cycling-knee-pain-everything-you-need-to-know-329957",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Cyclingnews",
+      "url": "https://www.cyclingnews.com/features/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Back In Motion Como",
+      "url": "https://backinmotion.com.au/como/news/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "clinic"
+    },
+    {
+      "title": "Cycling, The Injury Clinic (Geelong)",
+      "url": "https://theinjuryclinic.com.au/cycling/",
+      "type": "clinic"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Cyclists Clinic, UW Health",
+      "url": "https://www.uwhealth.org/treatments/cyclists-clinic",
+      "type": "clinic"
+    },
+    {
+      "title": "Cycling injuries, decoded, Ohio State Wexner Medical Center",
+      "url": "https://health.osu.edu/wellness/exercise-and-nutrition/cycling-injuries-and-bike-pain",
+      "type": "clinic"
+    },
+    {
+      "title": "Clarsen et al., Overuse injuries in professional road cyclists, Am J Sports Med 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20847225/",
+      "type": "academic"
+    },
+    {
+      "title": "Patellofemoral Pain Syndrome: Exercises, Alberta Health",
+      "url": "https://myhealth.alberta.ca/health/AfterCareInformation/pages/conditions.aspx?hwid=bo1601",
+      "type": "clinic"
+    },
+    {
+      "title": "5 Best Exercises for Runner's Knee, Cleveland Clinic Health Essentials",
+      "url": "https://health.clevelandclinic.org/exercises-for-patellofemoral-pain-syndrome-pfps",
+      "type": "clinic"
+    },
+    {
+      "title": "Patello-femoral syndrome physiotherapy leaflet, Cambridge University Hospitals NHS",
+      "url": "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella",
+      "type": "clinic"
+    },
+    {
+      "title": "4 Ways to Fix Anterior Knee Pain from Cycling, Active.com",
+      "url": "https://www.active.com/cycling/articles/4-ways-to-fix-anterior-knee-pain-from-cycling",
+      "type": "commercial media"
+    },
+    {
+      "title": "This is why your knees hurt when cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+      "type": "commercial media"
+    },
+    {
+      "title": "5 Tips for Managing Patellofemoral Pain, Medbridge",
+      "url": "https://www.medbridge.com/blog/5-tips-for-managing-patellofemoral-pain",
+      "type": "vendor"
+    },
+    {
+      "title": "Cyclist's Knee, Physio-Pedia",
+      "url": "https://www.physio-pedia.com/Cyclist%27s_Knee",
+      "type": "academic"
+    },
+    {
+      "title": "Exercise Program for IT Band Syndrome, UMM Health",
+      "url": "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+      "type": "clinic"
+    },
+    {
+      "title": "Kneecap Pain in Cyclists, Active.com",
+      "url": "https://www.active.com/cycling/articles/kneecap-pain-in-cyclists-why-it-happens-how-you-can-fix-it?page=2",
+      "type": "commercial media"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

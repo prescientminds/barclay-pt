@@ -1,0 +1,248 @@
+{
+  "slug": "foot-numbness",
+  "name": "Foot numbness and hot foot",
+  "area": "Foot and ankle",
+  "summary": "Burning, numbness or pain under the ball of the foot or in the toes, usually starting an hour or more into a ride. It comes from pressure on the nerves between the long bones of the foot, from cleats set too far forward, tight shoes or straps, and big gears. Achilles and calf pain from a saddle that is too high or too low is covered here too.",
+  "structures": "The small nerves that run between the heads of the long foot bones (digital nerves between the metatarsal heads), and the bone heads themselves when they take the load (metatarsalgia). The thick band under the sole (plantar fascia) when the problem shifts to heel pain.",
+  "signs": [
+    "Burning or pins and needles under the forefoot and into the toes",
+    "Sometimes on the top of the foot and big toe",
+    "Pain on the outer edge of the foot",
+    "Relief when the shoe is loosened or the foot is shaken out"
+  ],
+  "causes": [
+    "Cleat too far forward, so the ball of the foot sits ahead of the pedal axle",
+    "Narrow or tight shoes, over-tightened straps, toe clips",
+    "Small-platform cleats that concentrate pressure",
+    "Rigid shoes with poor arch support",
+    "Too much resistance through the pedal, big gears",
+    "Long rides; feet swell in heat and thick socks crowd the shoe in winter"
+  ],
+  "exercises": [
+    {
+      "name": "Plantar fascia stretch",
+      "purpose": "Lengthens the plantar fascia; the stretch named most often for arch and heel pain.",
+      "poses": "plantar fascia stretch",
+      "steps": [
+        "Sit on a chair and cross the affected leg over the other knee.",
+        "Keep the heel planted or held steady.",
+        "Hold the toes and gently pull them back toward the shin.",
+        "Hold, then release."
+      ],
+      "dose": "Hold 20 to 30 seconds, 3 reps (ULHT); hold 15 to 30 seconds, several times daily, especially after rides (Schwenker); hold about 15 seconds, 2 to 4 reps (Alberta); hold 5 to 10 seconds (Physio-pedia).",
+      "sources": [
+        "https://www.ulh.nhs.uk/patients/patient-information-library/plantar-fasciitis-exercises/",
+        "https://mywhoosh.com/prevent-puzzling-foot-pain-when-riding-that-just-wont-quit/",
+        "https://www.bannerhealth.com/healthcareblog/teach-me/how-to-keep-your-feet-healthy-for-cycling",
+        "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=tr5853",
+        "https://www.physio-pedia.com/Physiotherapy_for_Morton%27s_Neuroma"
+      ]
+    },
+    {
+      "name": "Eccentric heel drop",
+      "purpose": "The main loading exercise for mid-portion Achilles tendinopathy; builds tendon capacity.",
+      "equipment": "Step, wall or rail; rucksack for progression",
+      "poses": "eccentric heel drop",
+      "steps": [
+        "Stand on both feet with the heels over the edge of a step, legs straight, holding a wall or rail.",
+        "Use the good leg to rise up onto tiptoes.",
+        "Transfer the weight across to the affected leg.",
+        "Lower the heel of the affected leg slowly below the level of the step.",
+        "Return to tiptoes using the good leg and repeat."
+      ],
+      "dose": "3 sets of 15, twice a day, every day for at least 12 weeks, once with legs straight and once with knees slightly bent; progress with a loaded rucksack (OUH). 3 sets of 15 with a 3-second lowering phase (Roadman).",
+      "note": "OUH places this after two-leg and one-leg raises on flat ground, and several sources warn against dropping below the step with insertional (heel-bone) pain.",
+      "sources": [
+        "https://www.ouh.nhs.uk/media/0svhhdqk/86720achilles.pdf",
+        "https://cuh.nhs.uk/patient-information/achilles-tendinopathy-management-advice",
+        "https://www.hss.edu/health-library/move-better/common-cycling-injuries",
+        "https://roadmancycling.com/answers/cycling-achilles-tendon-pain-causes",
+        "https://www.plymouthhospitals.nhs.uk/display-pil/pil-achilles-tendinopathy--3955"
+      ]
+    },
+    {
+      "name": "Towel scrunch",
+      "purpose": "Strengthens the toe flexors and intrinsic foot muscles that keep the metatarsal heads from dropping and the foot from clawing in the shoe.",
+      "equipment": "Small towel; optional weight such as a can",
+      "poses": "towel scrunch",
+      "steps": [
+        "Sit in a chair with the affected foot on a small towel on a hard floor.",
+        "Keep the heel on the floor.",
+        "Scrunch the towel toward you with the toes.",
+        "Push it back into place and repeat."
+      ],
+      "dose": "8 to 12 reps per foot (Alberta); 2 to 3 sets of 10 to 15 (ULHT); 3 times each morning (HSS). Progress by placing a weight on the far end of the towel.",
+      "sources": [
+        "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=tr5853",
+        "https://www.ulh.nhs.uk/patients/patient-information-library/plantar-fasciitis-exercises/",
+        "https://www.hss.edu/health-library/move-better/plantar-fasciitis-stretches",
+        "https://www.bannerhealth.com/healthcareblog/teach-me/how-to-keep-your-feet-healthy-for-cycling",
+        "https://www.ncic.nhs.uk/services/podiatry/neuroma"
+      ]
+    },
+    {
+      "name": "Heel raise with slow lower",
+      "purpose": "Builds forefoot loading tolerance and calf strength so the foot does not collapse under pedal load.",
+      "equipment": "Wall or chair",
+      "poses": "heel raise slow lower",
+      "steps": [
+        "Stand with feet shoulder-width apart, holding a wall or chair for balance.",
+        "Slowly lift both heels, balancing on the toes.",
+        "Hold.",
+        "Slowly lower the heels back down."
+      ],
+      "dose": "2 to 3 sets of 10 to 15 (ULHT); hold 2 seconds at the top, 10 to 20 reps, 3 times each morning (HSS).",
+      "sources": [
+        "https://www.ulh.nhs.uk/patients/patient-information-library/plantar-fasciitis-exercises/",
+        "https://www.hss.edu/health-library/move-better/plantar-fasciitis-stretches",
+        "https://www.bikeradar.com/advice/sizing-and-fit/cycling-foot-pain",
+        "https://www.ncic.nhs.uk/services/podiatry/neuroma"
+      ]
+    },
+    {
+      "name": "Arch lift",
+      "purpose": "Activates the intrinsic arch muscles so the foot stays stable on the pedal instead of clawing or pronating.",
+      "poses": "arch lift",
+      "steps": [
+        "Stand or sit with feet flat, about hip-width apart.",
+        "Lift the inside arch into a dome shape.",
+        "Keep the toes flat and uncurled and the heel on the ground; the toes may slide slightly.",
+        "Lower and repeat."
+      ],
+      "dose": "2 to 3 sets of 10 to 15 (ULHT); 3 times each morning, reps unspecified (HSS).",
+      "sources": [
+        "https://www.hss.edu/health-library/move-better/plantar-fasciitis-stretches",
+        "https://www.ulh.nhs.uk/patients/patient-information-library/plantar-fasciitis-exercises/",
+        "https://www.ncic.nhs.uk/services/podiatry/neuroma",
+        "https://www.physio-pedia.com/Physiotherapy_for_Morton%27s_Neuroma"
+      ]
+    }
+  ],
+  "fit": [
+    "Move cleats back 10 to 20 mm in small steps; drop the saddle a few mm as they go",
+    "Fit a wider shoe with a higher, wider toe box; do not size up in length for width",
+    "Loosen the lower strap or forefoot closure so the forefoot can spread",
+    "Add an insole with a metatarsal pad behind the ball of the foot and arch support",
+    "Spread pressure with a larger pedal platform and cleat",
+    "Check saddle height; set too high it strains the Achilles and the ball of the foot",
+    "Raise cadence above about 90 rpm; wiggle and spread the toes on descents"
+  ],
+  "sources": [
+    {
+      "title": "Common Cycling Injuries, HSS Rehabilitation",
+      "url": "https://www.hss.edu/health-library/move-better/common-cycling-injuries",
+      "type": "clinic"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling injuries, decoded, Ohio State Wexner Medical Center",
+      "url": "https://health.osu.edu/wellness/exercise-and-nutrition/cycling-injuries-and-bike-pain",
+      "type": "clinic"
+    },
+    {
+      "title": "Physiotherapy for Cycling Injuries, goPhysio",
+      "url": "https://gophysiotherapy.co.uk/physiotherapy-for-cycling-injuries",
+      "type": "clinic"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Clarsen et al., Overuse injuries in professional road cyclists, Am J Sports Med 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20847225/",
+      "type": "academic"
+    },
+    {
+      "title": "Cycling foot pain, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/sizing-and-fit/cycling-foot-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling related foot pain, Cycling Weekly",
+      "url": "https://cyclingweekly.com/fitness/bike-fit/injury-prevention-foot-pain-149113",
+      "type": "commercial media"
+    },
+    {
+      "title": "Prevent Puzzling Foot Pain When Riding, MyWhoosh",
+      "url": "https://mywhoosh.com/prevent-puzzling-foot-pain-when-riding-that-just-wont-quit/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Plantar fasciitis stretches, HSS",
+      "url": "https://www.hss.edu/health-library/move-better/plantar-fasciitis-stretches",
+      "type": "academic"
+    },
+    {
+      "title": "How to keep your feet healthy for cycling, Banner Health",
+      "url": "https://www.bannerhealth.com/healthcareblog/teach-me/how-to-keep-your-feet-healthy-for-cycling",
+      "type": "clinic"
+    },
+    {
+      "title": "Plantar fasciitis exercises, United Lincolnshire Hospitals NHS",
+      "url": "https://www.ulh.nhs.uk/patients/patient-information-library/plantar-fasciitis-exercises/",
+      "type": "clinic"
+    },
+    {
+      "title": "Morton's neuroma, North Cumbria Integrated Care NHS podiatry",
+      "url": "https://www.ncic.nhs.uk/services/podiatry/neuroma",
+      "type": "clinic"
+    },
+    {
+      "title": "Plantar Fasciitis: Exercises to Relieve Pain, Alberta Health / Healthwise",
+      "url": "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=tr5853",
+      "type": "clinic"
+    },
+    {
+      "title": "Physiotherapy for Morton's Neuroma, Physio-pedia",
+      "url": "https://www.physio-pedia.com/Physiotherapy_for_Morton%27s_Neuroma",
+      "type": "academic"
+    },
+    {
+      "title": "Numb feet whilst cycling, road.cc",
+      "url": "https://road.cc/content/feature/numb-feet-whilst-cycling-313447",
+      "type": "commercial media"
+    },
+    {
+      "title": "Causes and Prevention of Hot Foot in Cyclists, Active.com",
+      "url": "https://www.active.com/cycling/articles/causes-and-prevention-of-hot-foot-in-cyclists",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to Treat Foot Pain From Cycling, PezCycling News",
+      "url": "https://www.active.com/cycling/articles/how-to-treat-foot-pain-from-cycling",
+      "type": "commercial media"
+    },
+    {
+      "title": "Achilles Tendinopathy: Advice and Management, Oxford University Hospitals NHS",
+      "url": "https://www.ouh.nhs.uk/media/0svhhdqk/86720achilles.pdf",
+      "type": "clinic"
+    },
+    {
+      "title": "Achilles tendinopathy management advice, Cambridge University Hospitals NHS",
+      "url": "https://cuh.nhs.uk/patient-information/achilles-tendinopathy-management-advice",
+      "type": "clinic"
+    },
+    {
+      "title": "Achilles tendinopathy, Plymouth Hospitals NHS",
+      "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-achilles-tendinopathy--3955",
+      "type": "clinic"
+    },
+    {
+      "title": "An Active Approach to Cycling Injuries: Ankle and Foot, Zwift Insider",
+      "url": "https://zwiftinsider.com/cycling-injuries-ankle-and-foot",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling Achilles tendon pain causes, Roadman Cycling",
+      "url": "https://roadmancycling.com/answers/cycling-achilles-tendon-pain-causes",
+      "type": "independent"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

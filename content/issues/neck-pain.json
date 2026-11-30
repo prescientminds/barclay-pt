@@ -1,0 +1,202 @@
+{
+  "slug": "neck-pain",
+  "name": "Neck pain",
+  "area": "Neck and shoulders",
+  "summary": "An ache across the back and sides of the neck, often spreading into the tops of the shoulders. It comes from holding the head up to see the road while the torso leans forward over bars that are too low or too far away.",
+  "structures": "The joints of the neck (cervical spine), the deep muscles at the front of the neck that hold the head (deep neck flexors), and the upper trapezius and shoulder-girdle muscles.",
+  "signs": [
+    "Ache in the back and sides of the neck that builds through a ride",
+    "Tightness across the tops of the shoulders",
+    "Muscle spasm after long rides"
+  ],
+  "causes": [
+    "Reach too long or bars too low, so the neck hyperextends",
+    "Too much body weight through the bars",
+    "Handlebar height and angle, elbow position, stem length",
+    "Weak or low-endurance deep neck flexors and shoulder muscles",
+    "Holding one position too long, especially on an indoor trainer",
+    "Over-gripping the bars; tight hamstrings or hip flexors that round the back"
+  ],
+  "exercises": [
+    {
+      "name": "Chin tuck",
+      "purpose": "Resets the cervical spine after prolonged neck extension on the bike.",
+      "poses": "chin tuck",
+      "steps": [
+        "Stand or sit tall with the spine neutral.",
+        "Place a hand or two fingers on the chin.",
+        "Slide the head straight back, making a double chin, without tilting it up or down.",
+        "Hold, then release."
+      ],
+      "dose": "10 reps, hold 3 to 5 seconds (Therapeutic Associates); hold 5 seconds, 5 reps (Active.com).",
+      "note": "Active.com also lists a chin-to-chest flexion stretch under the same heading; the retraction version is the one the physiotherapist sources name.",
+      "sources": [
+        "https://www.therapeuticassociates.com/?p=16275",
+        "https://www.active.com/cycling/articles/exercises-to-treat-shoulder-and-neck-pain-from-cycling",
+        "https://cyclingweekly.com/fitness/cycling-neck-pain-prevent-treat-145063"
+      ]
+    },
+    {
+      "name": "Thoracic extension over a foam roller",
+      "purpose": "Reverses the rounded upper back of the riding position and reduces load at the base of the neck.",
+      "equipment": "Foam roller or a tightly rolled towel",
+      "poses": "thoracic extension foam roller",
+      "steps": [
+        "Lie face up with knees bent and feet flat.",
+        "Place the foam roller horizontally under the upper back, just below the shoulder blades.",
+        "Support the head with the hands.",
+        "Let the head and shoulders drop back over the roller, keeping the ribs down.",
+        "Bring the arms overhead toward the floor."
+      ],
+      "dose": "Hold 1 to 2 minutes with deep breaths (Bicycling SA).",
+      "sources": [
+        "https://www.bicycling.co.za/health/these-thoracic-mobility-moves-for-posture-related-pain/",
+        "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain",
+        "https://www.physio-pedia.com/Cyclist%27s_Neck",
+        "https://www.therapeuticassociates.com/?p=16275"
+      ]
+    },
+    {
+      "name": "Shoulder-blade squeeze",
+      "purpose": "Strengthens the lower trapezius and scapular retractors that hold the shoulders back on the bike.",
+      "poses": "shoulder blade squeeze",
+      "steps": [
+        "Sit or stand tall with arms at the sides and shoulders relaxed.",
+        "Squeeze the shoulder blades down and together without shrugging.",
+        "Hold about 6 seconds.",
+        "Relax."
+      ],
+      "dose": "8 to 12 reps (Kaiser); hold 5 seconds, 10 reps (Active.com); wall press hold 5 seconds, 10 reps daily (BikeRadar).",
+      "sources": [
+        "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+        "https://www.active.com/cycling/articles/exercises-to-treat-shoulder-and-neck-pain-from-cycling",
+        "https://www.bikeradar.com/advice/fitness-and-training/how-to-prevent-neck-pain-when-road-riding",
+        "https://cyclingweekly.com/fitness/cycling-neck-pain-prevent-treat-145063"
+      ]
+    },
+    {
+      "name": "Upper trapezius stretch",
+      "purpose": "Lengthens the upper traps and levator scapulae that tighten when the neck is held in extension.",
+      "poses": "upper trapezius stretch",
+      "steps": [
+        "Sit or stand tall with shoulders relaxed.",
+        "Look straight ahead and tilt the head toward one shoulder, keeping the other shoulder down.",
+        "Hold 15 to 30 seconds.",
+        "Slowly return to the start.",
+        "Repeat toward the other shoulder."
+      ],
+      "dose": "2 to 4 reps each side (Kaiser); hold 5 seconds, 5 reps (Active.com); 2 stretches per side (BikeRadar).",
+      "note": "Kaiser and BikeRadar allow the same-side hand to pull the head gently further, and BikeRadar adds a chin tuck and rotation toward the stretched side; the plain tilt is the common version.",
+      "sources": [
+        "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+        "https://www.active.com/cycling/articles/exercises-to-treat-shoulder-and-neck-pain-from-cycling",
+        "https://www.bikeradar.com/advice/fitness-and-training/how-to-prevent-neck-pain-when-road-riding"
+      ]
+    },
+    {
+      "name": "Neck rotation",
+      "purpose": "Restores rotation for checking traffic and cornering.",
+      "poses": "neck rotation",
+      "steps": [
+        "Sit tall or stand with feet hip-width apart, chin level.",
+        "Turn the head to one side and hold.",
+        "Turn the head to the other side and hold."
+      ],
+      "dose": "Hold 15 to 30 seconds each side, 2 to 4 reps (Kaiser); hold 5 seconds, 5 reps per side (Active.com); hold 10 seconds (Physio-pedia).",
+      "note": "RoadBikeRider recommends full neck rolls; physical therapists in that page's comments advise against rolling through extension, and the clinical sources use rotation only.",
+      "sources": [
+        "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+        "https://www.active.com/cycling/articles/exercises-to-treat-shoulder-and-neck-pain-from-cycling",
+        "https://www.physio-pedia.com/Cyclist%27s_Neck"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Cyclingnews",
+      "url": "https://www.cyclingnews.com/features/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling, The Injury Clinic (Geelong)",
+      "url": "https://theinjuryclinic.com.au/cycling/",
+      "type": "clinic"
+    },
+    {
+      "title": "Physiotherapy for Cycling Injuries, goPhysio",
+      "url": "https://gophysiotherapy.co.uk/physiotherapy-for-cycling-injuries",
+      "type": "clinic"
+    },
+    {
+      "title": "Thompson & Rivara, Bicycle-Related Injuries, Am Fam Physician 2001",
+      "url": "https://www.aafp.org/afp/2001/0515/p2007.html",
+      "type": "academic"
+    },
+    {
+      "title": "Cycling injuries, decoded, Ohio State Wexner Medical Center",
+      "url": "https://health.osu.edu/wellness/exercise-and-nutrition/cycling-injuries-and-bike-pain",
+      "type": "clinic"
+    },
+    {
+      "title": "Wilber et al., Overuse injuries among recreational cyclists, Int J Sports Med 1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7649713/",
+      "type": "academic"
+    },
+    {
+      "title": "Dettori & Norvell, Non-traumatic bicycle injuries, Sports Med 2006",
+      "url": "https://trid.trb.org/View/798572",
+      "type": "academic"
+    },
+    {
+      "title": "Cycling: Stretches to Avoid a Stiff Neck, Therapeutic Associates Physical Therapy",
+      "url": "https://www.therapeuticassociates.com/?p=16275",
+      "type": "clinic"
+    },
+    {
+      "title": "How to combat neck pain caused by cycling, Cycling Weekly",
+      "url": "https://cyclingweekly.com/fitness/cycling-neck-pain-prevent-treat-145063",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to prevent neck pain from cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-prevent-neck-pain-when-road-riding",
+      "type": "commercial media"
+    },
+    {
+      "title": "Exercises to Treat Shoulder and Neck Pain from Cycling, Active.com",
+      "url": "https://www.active.com/cycling/articles/exercises-to-treat-shoulder-and-neck-pain-from-cycling",
+      "type": "commercial media"
+    },
+    {
+      "title": "Thoracic mobility moves for posture-related pain, Bicycling South Africa",
+      "url": "https://www.bicycling.co.za/health/these-thoracic-mobility-moves-for-posture-related-pain/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cyclist's Neck, Physio-pedia",
+      "url": "https://www.physio-pedia.com/Cyclist%27s_Neck",
+      "type": "academic"
+    },
+    {
+      "title": "Ulnar Neuropathy (Handlebar Palsy): Exercises, Kaiser Permanente / Healthwise",
+      "url": "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ulnar-neuropathy-handlebar-palsy-exercises.zp4521",
+      "type": "clinic"
+    },
+    {
+      "title": "Top 7 wrist mobility exercises for cycling, Cycling Weekly",
+      "url": "https://cyclingweekly.com/fitness/top-7-wrist-mobility-exercises-for-cycling-heres-how-to-prevent-hand-related-pain",
+      "type": "commercial media"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

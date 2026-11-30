@@ -1,0 +1,219 @@
+{
+  "slug": "it-band-pain",
+  "name": "IT band pain",
+  "area": "Knee",
+  "summary": "Pain on the outside of the knee where the IT band crosses the joint; after kneecap pain it is the most common knee complaint. On the bike it comes from saddle position, stance width and cleats that make the knee track off line, with tight or weak hip muscles behind it.",
+  "structures": "The long band of tissue down the outer thigh (iliotibial band) where it attaches at the outer knee, and the hip muscles that tension it (tensor fasciae latae, gluteus medius and maximus). The fat and small fluid sac (bursa) at the outer knee can also be irritated.",
+  "signs": [
+    "Sharp or burning pain on the outer knee",
+    "Worst at about 30 degrees of knee bend in the pedal stroke",
+    "Starts after a set time or distance into a ride",
+    "Comes on earlier with each subsequent ride"
+  ],
+  "causes": [
+    "Stance width too narrow",
+    "Saddle height and setback, with a high saddle the most often blamed",
+    "Cleat set-up that makes the knee track outward or inward",
+    "Tight TFL and general hip tightness",
+    "Hip muscle imbalance and weak hip stabilisers",
+    "Increasing distance, speed or hills too quickly"
+  ],
+  "exercises": [
+    {
+      "name": "Standing IT band stretch",
+      "purpose": "Lengthens the IT band and tensor fasciae latae from the hip.",
+      "equipment": "Wall, chair or table for support.",
+      "poses": "standing it band stretch",
+      "steps": [
+        "Stand with one side next to a wall and rest that arm on it.",
+        "Cross the foot nearest the wall behind the other foot, keeping that leg straight.",
+        "Keep both feet on the floor and slowly lean the hip toward the wall until a stretch is felt on the outside of the hip and thigh.",
+        "Do not bend forward or twist at the waist.",
+        "Hold, return to standing, and repeat on the other side."
+      ],
+      "dose": "Hold 20 seconds, 3 to 4 repetitions per side.",
+      "note": "Two versions appear: the sideways hip lean is most common; Back In Motion and UMM's forward fold instead reach down toward the ankle of the rear leg.",
+      "sources": [
+        "https://www.harvardhealth.org/staying-healthy/preventing-and-treating-iliotibial-it-band-syndrome-tips-for-pain-free-movement",
+        "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+        "https://backinmotion.com.au/blog/article/itb-knee-pain-after-cycling",
+        "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+        "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella"
+      ]
+    },
+    {
+      "name": "Figure-4 glute stretch",
+      "purpose": "Stretches the gluteals and piriformis that attach into the IT band.",
+      "poses": "figure-4 stretch",
+      "steps": [
+        "Lie on your back with the knees bent and feet on the floor.",
+        "Place one ankle on the opposite thigh just above the knee, with that knee pointing out to the side.",
+        "Keep the head on the floor and the shoulders relaxed.",
+        "Hold the back of the supporting thigh with both hands and lift that foot off the floor, drawing the legs toward the chest until a stretch is felt in the hip and buttock of the crossed leg.",
+        "Hold, lower, and repeat on the other side."
+      ],
+      "dose": "Hold 20 to 30 seconds, 2 to 4 repetitions per side.",
+      "note": "Hold time ranges from 10 seconds (BikeRadar) to 60 to 90 seconds (Roadman); most sources sit at 20 to 30 seconds.",
+      "sources": [
+        "https://www.harvardhealth.org/staying-healthy/preventing-and-treating-iliotibial-it-band-syndrome-tips-for-pain-free-movement",
+        "https://backinmotion.com.au/blog/article/itb-knee-pain-after-cycling",
+        "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+        "https://www.bikeradar.com/advice/fitness-and-training/it-band-injuries-and-cycling-what-you-need-to-know",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide"
+      ]
+    },
+    {
+      "name": "Clamshell",
+      "purpose": "Strengthens the gluteus medius and external rotators so the hip stops adducting and loading the IT band.",
+      "equipment": "Floor; optional resistance loop.",
+      "poses": "clamshell",
+      "steps": [
+        "Lie on your side with feet together and knees bent.",
+        "Keeping the feet together, slowly raise the top knee without moving the pelvis.",
+        "Lower slowly.",
+        "Complete the set, then repeat on the other side.",
+        "To increase resistance, use a resistance band above the knees."
+      ],
+      "dose": "15 repetitions per side, 2 to 3 sets.",
+      "sources": [
+        "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+        "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+        "https://www.bikeradar.com/advice/fitness-and-training/it-band-injuries-and-cycling-what-you-need-to-know",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://cyclingmagazine.ca/?p=100429"
+      ]
+    },
+    {
+      "name": "Side-lying hip abduction",
+      "purpose": "Strengthens the gluteus medius in the position the Fredericson ITB protocol uses.",
+      "equipment": "Floor; optional ankle weight or band.",
+      "poses": "side-lying hip abduction",
+      "steps": [
+        "Lie on your side with the top leg straight and the body in a straight line.",
+        "Lift the top leg about 6 to 8 inches, keeping the leg and hip straight. Do not roll back onto the hip.",
+        "Hold 5 seconds.",
+        "Lower slowly.",
+        "Complete the set, then switch sides."
+      ],
+      "dose": "10 to 15 repetitions per side, 2 to 3 sets; progress with ankle weights or a band around the shins.",
+      "note": "UMM bends the bottom knee for support; the other sources keep both legs straight. Harvard gives a standing side leg lift instead.",
+      "sources": [
+        "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+        "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+        "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+        "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+        "https://www.harvardhealth.org/staying-healthy/preventing-and-treating-iliotibial-it-band-syndrome-tips-for-pain-free-movement"
+      ]
+    },
+    {
+      "name": "Foam rolling the lateral thigh",
+      "purpose": "Releases tight tissue along the outer thigh and lateral hip.",
+      "equipment": "Foam roller; tennis or squash ball as an alternative.",
+      "poses": "foam roll lateral thigh",
+      "steps": [
+        "Lie on your side with a foam roller under the outer thigh, starting at the hip.",
+        "Bend the top leg forward and plant that foot on the floor for support.",
+        "Roll slowly from the hip down toward the knee.",
+        "Load as much body weight onto the rolling leg as tolerated.",
+        "Pause on tender spots until they soften."
+      ],
+      "dose": "3 x 60 seconds per leg, daily after training.",
+      "note": "Disputed: Back In Motion, BikeRadar's chiropractor and Physio-Pedia recommend rolling the IT band; physio Bianca Broadbent calls rolling the band itself futile and Paul Hough says to target the quadriceps and TFL instead.",
+      "sources": [
+        "https://backinmotion.com.au/blog/article/itb-knee-pain-after-cycling",
+        "https://www.bikeradar.com/advice/fitness-and-training/it-band-injuries-and-cycling-what-you-need-to-know",
+        "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+        "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+        "https://www.physio-pedia.com/Cyclist%27s_Knee"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nicole Oh, Your definitive guide to knee pain and cycling, Cycling Weekly",
+      "url": "https://cyclingweekly.com/fitness/cycling-knee-pain-everything-you-need-to-know-329957",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries, treatment and prevention, Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/fitness/common-cycling-injuries-349671",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Cyclingnews",
+      "url": "https://www.cyclingnews.com/features/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "commercial media"
+    },
+    {
+      "title": "Common cycling injuries and how to prevent them, Back In Motion Como",
+      "url": "https://backinmotion.com.au/como/news/common-cycling-injuries-and-how-to-prevent-them",
+      "type": "clinic"
+    },
+    {
+      "title": "Physiotherapy for Cycling Injuries, goPhysio",
+      "url": "https://gophysiotherapy.co.uk/physiotherapy-for-cycling-injuries",
+      "type": "clinic"
+    },
+    {
+      "title": "Cycling, The Injury Clinic (Geelong)",
+      "url": "https://theinjuryclinic.com.au/cycling/",
+      "type": "clinic"
+    },
+    {
+      "title": "How to fix the 6 most common types of pain caused by cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/how-to-fix-5-of-the-most-common-causes-of-bike-pain",
+      "type": "commercial media"
+    },
+    {
+      "title": "Preventing and treating IT band syndrome, Harvard Health Publishing",
+      "url": "https://www.harvardhealth.org/staying-healthy/preventing-and-treating-iliotibial-it-band-syndrome-tips-for-pain-free-movement",
+      "type": "academic"
+    },
+    {
+      "title": "Exercise Program for IT Band Syndrome, UMM Health",
+      "url": "https://www.ummhealth.org/health-library/exercise-program-for-it-band-syndrome",
+      "type": "clinic"
+    },
+    {
+      "title": "ITB & Knee Pain After Cycling, Back In Motion",
+      "url": "https://backinmotion.com.au/blog/article/itb-knee-pain-after-cycling",
+      "type": "clinic"
+    },
+    {
+      "title": "This is why your knees hurt when cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/cycling-knee-pain-the-problem-areas/",
+      "type": "commercial media"
+    },
+    {
+      "title": "Patello-femoral syndrome physiotherapy leaflet, Cambridge University Hospitals NHS",
+      "url": "https://cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella",
+      "type": "clinic"
+    },
+    {
+      "title": "ITB Syndrome Exercises Handout, Carepatron",
+      "url": "https://carepatron.com/files/itb-syndrome-exercises-handout.pdf",
+      "type": "vendor"
+    },
+    {
+      "title": "IT band and hip pain from cycling, BikeRadar",
+      "url": "https://www.bikeradar.com/advice/fitness-and-training/it-band-injuries-and-cycling-what-you-need-to-know",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cycling hip pain: causes and fixes, Roadman Cycling",
+      "url": "https://roadmancycling.com/blog/cycling-hip-pain-causes-fixes-guide",
+      "type": "commercial media"
+    },
+    {
+      "title": "How to strengthen your glute medius, Canadian Cycling Magazine",
+      "url": "https://cyclingmagazine.ca/?p=100429",
+      "type": "commercial media"
+    },
+    {
+      "title": "Cyclist's Knee, Physio-Pedia",
+      "url": "https://www.physio-pedia.com/Cyclist%27s_Knee",
+      "type": "academic"
+    }
+  ],
+  "note": "Draft for clinical review. Nothing here replaces an assessment."
+}

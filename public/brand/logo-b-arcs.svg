@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<style>@font-face{font-family:"Fraunces";src:url("/fonts/fraunces-v38-latin-300.woff2") format("woff2");font-weight:300}
+@font-face{font-family:"Switzer";src:url("/fonts/Switzer-Medium.woff2") format("woff2");font-weight:500}
+.w{font:300 74px "Fraunces",Georgia,serif;letter-spacing:.06em;fill:#1f2a2b} .s{font:500 14px "Switzer",Arial,sans-serif;letter-spacing:.32em;fill:#1f2a2b}</style>
+<rect width="600" height="600" fill="#f3ecdc"/>
+<g fill="none" stroke-linecap="round">
+  <path d="M190 330 a 110 110 0 1 1 220 0" stroke="#1f2a2b" stroke-width="4"/>
+  <path d="M248 300 a 52 36 0 1 1 104 0" stroke="#1f5f6b" stroke-width="4"/>
+  <path d="M300 264 L 300 330" stroke="#1f2a2b" stroke-width="4"/>
+  <circle cx="300" cy="264" r="5" fill="#1f5f6b"/>
+</g><text class="w" x="300" y="470" text-anchor="middle">BARCLAY</text>
+<text class="s" x="300" y="508" text-anchor="middle">PHYSICAL THERAPY</text></svg>
