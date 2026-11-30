@@ -130,7 +130,10 @@ function placeDives() {
     else if (canL || (!canR && roomL >= roomR)) { left = pts; right = []; }
     else { left = []; right = pts; }
     // stage cards on screen are obstacles too
+    // obstacles besides the drawing: any stage card, and the issues box in its slot
+    const boxR = ui.concerns.getBoundingClientRect();
     const cards = [...document.querySelectorAll('.card')].map((c) => c.getBoundingClientRect()).filter((r) => r.bottom > 0 && r.top < innerHeight && r.width > 0);
+    if (boxR.width) cards.push({ left: boxR.left - 16, right: boxR.right + 16, top: boxR.top - 16, bottom: boxR.bottom + 16 });
     const hits = (r, obs) => obs.some((o) => r.left < o.right && r.right > o.left && r.top < o.bottom && r.bottom > o.top);
     const drawing = { left: bb.minX, right: bb.maxX, top: bb.minY, bottom: bb.maxY };
     const columns = [];
