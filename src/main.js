@@ -7,7 +7,7 @@ import { createSky } from './sky.js';
 import { createPost } from './post.js';
 import { createFlowers } from './flowers.js';
 import { STAGES } from './stages.js';
-import { STOPS, PHOTOS } from './stops.js';
+import { STOPS, PHOTO_SETS } from './stops.js';
 import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -77,15 +77,41 @@ const stopUI = STOPS.map((st) => {
   overlay.appendChild(el);
   return { st, el, box: el.querySelector('.concerns'), d: 0, rising: true };
 });
-const photoUI = PHOTOS.map((ph) => {
-  const el = document.createElement('figure'); el.className = 'photo float';
-  el.style.setProperty('--tilt', `${ph.tilt}deg`);
-  el.innerHTML = `<img src="./photos/${ph.src}.jpg" alt="${ph.alt}" loading="lazy">`;
-  overlay.appendChild(el);
-  const img = el.querySelector('img');
-  return { ph, el, img, aspect: 1 };
+const setUI = PHOTO_SETS.map((set) => {
+  const photos = set.photos.map(([src, alt]) => {
+    const el = document.createElement('figure'); el.className = 'photo float';
+    el.innerHTML = `<img src="./photos/${src}.jpg" alt="${alt}" loading="lazy">`;
+    overlay.appendChild(el);
+    const img = el.querySelector('img');
+    const u = { el, img, aspect: 1, x: 0, y: 0, w: 0, h: 0 };
+    const setAspect = () => { if (img.naturalWidth) u.aspect = img.naturalWidth / img.naturalHeight; };
+    img.addEventListener('load', setAspect); setAspect();
+    return u;
+  });
+  return { set, photos, d: 0, rising: true, right: true, rect: null, fit: 1, clash: 1 };
 });
-for (const u of photoUI) { const set = () => { if (u.img.naturalWidth) u.aspect = u.img.naturalWidth / u.img.naturalHeight; }; u.img.addEventListener('load', set); set(); }
+// lay a set out on a grid in the free column: one or two columns, rows sized so the whole set fits between header and HUD
+function layoutSet(ui, bb, right, boxInset, margin) {
+  const gap = 16, top = 96, bottom = innerHeight - 184;
+  const col = right ? innerWidth - boxInset - (bb.maxX + margin) : bb.minX - margin - boxInset;
+  const n = ui.photos.length;
+  const twoCols = n > 1 && col >= 2 * 170 + gap;
+  const cols = twoCols ? 2 : 1, rows = Math.ceil(n / cols);
+  const cellW = Math.min(300, (col - (cols - 1) * gap) / cols);
+  const rowH = Math.min(260, (bottom - top - (rows - 1) * gap) / rows);
+  const outer = right ? innerWidth - boxInset : boxInset; // the edge the grid is flush to, matching the box's inset
+  let minX = Infinity, maxX = -Infinity, maxY = -Infinity;
+  ui.photos.forEach((u, i) => {
+    const c = i % cols, r = Math.floor(i / cols);
+    u.w = Math.round(Math.max(90, Math.min(cellW, rowH * u.aspect)));
+    u.h = Math.round(u.w / u.aspect);
+    u.x = right ? Math.round(outer - (c + 1) * cellW - c * gap + (cellW - u.w)) : Math.round(outer + c * (cellW + gap));
+    u.y = Math.round(top + r * (rowH + gap));
+    minX = Math.min(minX, u.x); maxX = Math.max(maxX, u.x + u.w); maxY = Math.max(maxY, u.y + u.h);
+  });
+  ui.rect = { minX, maxX, minY: top, maxY };
+  ui.fit = col >= 150 ? 1 : 0;
+}
 const bell = (x, a, b) => { const w = (b - a) * 0.3; return THREE.MathUtils.smoothstep(x, a, a + w) * (1 - THREE.MathUtils.smoothstep(x, b - w, b)); };
 function placeOverlay(build) {
   const bb = riderScreenBox();
@@ -115,27 +141,29 @@ function placeOverlay(build) {
     ui.box.style.left = ui.right ? 'auto' : `${inset}px`;
     ui.box.style.right = ui.right ? `${inset}px` : 'auto';
   }
-  // photos float in the column across from the box (or whichever side is freer when no box is up),
-  // upper or lower half, rising slowly through their window; they fade out when the column is too narrow
+  // photo sets take the column across from the box (or the freer side when no box is up). A set is laid out while it is
+  // still faint and then holds still; it slides in from its side and fades if the drawing moves onto it
   const photoRight = boxOn ? !boxSideRight : runR >= runL;
-  const run = photoRight ? runR : runL;
-  const column = run - edge;
-  const fit = THREE.MathUtils.clamp((column - 150) / 90, 0, 1);
-  for (const u of photoUI) {
-    const [a, b] = u.ph.win;
-    const d = bell(build, a, b) * fit;
-    u.el.style.opacity = d.toFixed(3);
-    if (d < 0.01) { u.el.style.visibility = 'hidden'; continue; }
-    u.el.style.visibility = 'visible';
-    const maxH = Math.min(260, innerHeight * 0.3);
-    const w = Math.round(Math.max(120, Math.min(300, column, maxH * u.aspect)));
-    const h = Math.round(w / u.aspect);
-    const t = (build - a) / (b - a);
-    const drift = (0.5 - t) * 90;
-    const x = photoRight ? Math.round(bb.maxX + margin + (column - w) / 2) : Math.round(bb.minX - margin - (column - w) / 2 - w);
-    const y = u.ph.slot === 'upper' ? Math.round(96 + drift) : Math.round(innerHeight - 184 - h + drift);
-    u.el.style.width = `${w}px`;
-    u.el.style.transform = `translate(${x}px, ${y}px) rotate(var(--tilt))`;
+  for (const ui of setUI) {
+    const [a, b] = ui.set.win;
+    const d = bell(build, a, b);
+    if (d !== ui.d) ui.rising = d > ui.d;
+    ui.d = d;
+    if (d < 0.01) { for (const u of ui.photos) { u.el.style.opacity = '0'; u.el.style.visibility = 'hidden'; } ui.rect = null; continue; }
+    // lay out while faint and rising; also whenever the held layout has stopped working (too narrow a column, or the drawing on it)
+    if (!ui.rect || (d < 0.35 && ui.rising) || ui.fit === 0 || ui.clash < 1) { ui.right = photoRight; layoutSet(ui, bb, ui.right, boxInset, margin); }
+    const r = ui.rect;
+    const ox = Math.max(0, Math.min(r.maxX, bb.maxX) - Math.max(r.minX, bb.minX)), oy = Math.max(0, Math.min(r.maxY, bb.maxY) - Math.max(r.minY, bb.minY));
+    const clash = ox > 0 && oy > 0 ? THREE.MathUtils.clamp(1 - Math.min(ox, oy) / 40, 0, 1) : 1;
+    ui.clash = clash;
+    const op = d * ui.fit * clash;
+    const slide = (1 - THREE.MathUtils.smoothstep(d, 0, 1)) * 48 * (ui.right ? 1 : -1);
+    for (const u of ui.photos) {
+      u.el.style.visibility = op > 0.01 ? 'visible' : 'hidden';
+      u.el.style.opacity = op.toFixed(3);
+      u.el.style.width = `${u.w}px`;
+      u.el.style.transform = `translate(${u.x + slide}px, ${u.y}px)`;
+    }
   }
 }
 
@@ -167,7 +195,7 @@ function riderScreenBox() {
 
 // ---- scroll → progress (0..3 across the four stage sections)
 const state = { progress: 0, build: 0 };
-window.__dbg = { post, scene, terrain, sky, renderer, state, rider, camera, riderScreenBox: () => riderScreenBox() };
+window.__dbg = { post, scene, terrain, sky, renderer, state, rider, camera, riderScreenBox: () => riderScreenBox(), stopUI, setUI };
 ScrollTrigger.create({
   trigger: '#stages', start: 'top top', end: 'bottom bottom', scrub: 0.8,
   onUpdate: (self) => { state.progress = self.progress * 3; },

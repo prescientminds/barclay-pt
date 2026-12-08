@@ -36,16 +36,12 @@ export const STOPS = [
   },
 ];
 
-// slot: upper or lower half of the free column; tilt in degrees
-export const PHOTOS = [
-  { src: 'will-cap', win: [0.03, 0.16], slot: 'upper', tilt: -1.6, alt: 'Will Barclay' },
-  { src: 'crit-start', win: [0.1, 0.24], slot: 'lower', tilt: 1.2, alt: '' },
-  { src: 'will-treating', win: [0.2, 0.34], slot: 'upper', tilt: 1.8, alt: 'Will Barclay treating a rider' },
-  { src: 'treatment-hands', win: [0.29, 0.43], slot: 'lower', tilt: -1.3, alt: 'Hands-on treatment' },
-  { src: 'corner-pack', win: [0.39, 0.53], slot: 'upper', tilt: -2.1, alt: '' },
-  { src: 'crit-dusk', win: [0.49, 0.63], slot: 'lower', tilt: 1.5, alt: '' },
-  { src: 'bottle-handup', win: [0.58, 0.72], slot: 'upper', tilt: 1.1, alt: '' },
-  { src: 'desert-climb', win: [0.67, 0.81], slot: 'lower', tilt: -1.8, alt: '' },
-  { src: 'alps-road', win: [0.77, 0.9], slot: 'upper', tilt: 1.4, alt: '' },
-  { src: 'team-nationals', win: [0.86, 0.99], slot: 'lower', tilt: -1.2, alt: 'Project Echelon Racing' },
+// Photos arrive in sets of two or three, square to the screen, in the column across from the box.
+// A set slides in from its side, holds still through its window, then slides out.
+export const PHOTO_SETS = [
+  { win: [0.03, 0.2], photos: [['will-cap', 'Will Barclay'], ['crit-start', '']] },
+  { win: [0.22, 0.4], photos: [['will-treating', 'Will Barclay treating a rider'], ['treatment-hands', 'Hands-on treatment'], ['will-headshot', 'Will Barclay']] },
+  { win: [0.44, 0.62], photos: [['corner-pack', ''], ['crit-dusk', ''], ['crit-corner', '']] },
+  { win: [0.63, 0.77], photos: [['bottle-handup', ''], ['sprint-blur', '']] },
+  { win: [0.82, 0.99], photos: [['desert-climb', ''], ['alps-road', ''], ['team-nationals', 'Project Echelon Racing']] },
 ];
