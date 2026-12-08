@@ -63,13 +63,13 @@ document.querySelectorAll('.card').forEach((card) => {
   ScrollTrigger.create({ trigger: card, start: 'top 80%', onEnter: () => tl.play(), onLeaveBack: () => tl.pause(0) });
 });
 
-// ---- anatomy dives: the camera leans in to the joint, the muscles draw onto the limb, names and concerns appear
+// ---- anatomy dives: the muscles draw onto the limb, names and concerns appear (camera stays on the ride)
 const DIVES = {
-  ankle: { win: [0.2, 0.275], off: [0.34, 0.1, 0.5] },
-  knee: { win: [0.36, 0.435], off: [0.4, 0.08, 0.62] },
-  hip: { win: [0.44, 0.515], off: [0.42, 0.18, 0.7] },
-  back: { win: [0.8, 0.875], off: [-0.25, 0.3, 0.78] },
-  shoulder: { win: [0.92, 0.995], off: [0.4, 0.2, 0.7] },
+  ankle: { win: [0.2, 0.275] },
+  knee: { win: [0.36, 0.435] },
+  hip: { win: [0.44, 0.515] },
+  back: { win: [0.8, 0.875] },
+  shoulder: { win: [0.92, 0.995] },
 };
 const anatLayer = document.querySelector('.callouts');
 const diveUI = AREAS.map((a) => {
@@ -161,9 +161,19 @@ function placeDives() {
       });
     };
     place(left, -1); place(right, 1);
-    // the issues box lives in one fixed slot, bottom left; it narrows so it never reaches the drawing
-    const boxLeft = innerWidth * 0.08;
-    ui.concerns.style.width = `${Math.round(Math.max(290, Math.min(420, bb.minX - margin - boxLeft)))}px`;
+    // the issues box sits bottom left and narrows so it never reaches the drawing;
+    // when the bike fills the left of the frame (end of the ride) it moves to the right slot instead
+    // and if the drawing still crowds it, it slides outward toward the screen edge rather than narrowing past 290
+    const boxInset = innerWidth * 0.08, edgeMin = 24;
+    const runL = bb.minX - margin, runR = innerWidth - bb.maxX - margin; // free run from the screen edge
+    const onRight = runL - boxInset < 290 && runR > runL;
+    const room = onRight ? runR : runL;
+    const w = Math.round(Math.max(290, Math.min(420, room - boxInset)));
+    const inset = Math.round(Math.min(boxInset, Math.max(edgeMin, room - w)));
+    ui.concerns.classList.toggle('right', onRight);
+    ui.concerns.style.width = `${w}px`;
+    ui.concerns.style.left = onRight ? 'auto' : `${inset}px`;
+    ui.concerns.style.right = onRight ? `${inset}px` : 'auto';
   }
 }
 
@@ -241,7 +251,6 @@ const lookPath = new THREE.CatmullRomCurve3([
   new THREE.Vector3(-0.22, -0.02, 0), new THREE.Vector3(-0.15, 0.25, 0), new THREE.Vector3(0.0, 0.45, 0),
   new THREE.Vector3(0.1, 0.55, 0), new THREE.Vector3(0.6, 0.55, -0.1), new THREE.Vector3(4.0, 0.3, 0.0),
 ], false, 'centripetal');
-const _dpos = new THREE.Vector3(), _dlook = new THREE.Vector3();
 const camPos = new THREE.Vector3(), look = new THREE.Vector3(), sunDir = new THREE.Vector3(), sunDirB = new THREE.Vector3();
 const _viewDir = new THREE.Vector3(), _invQ = new THREE.Quaternion();
 
@@ -280,14 +289,7 @@ renderer.setAnimationLoop((now) => {
   lookPath.getPoint(t, look);
   rider.group.position.x = Math.max(0, t - 0.82) * 8.0; // rolls forward once the bike is whole
   look.x += rider.group.position.x * 0.85; camPos.x += rider.group.position.x * 0.6; // keep the rider framed as it rolls
-  // lean in to whichever area is diving
-  for (const k in DIVES) {
-    const d = rider.state.dive[k]; if (!(d > 0.0005)) continue;
-    const anchor = rider.anchors[AREAS.find((a) => a.key === k).anchor];
-    _dpos.copy(anchor).add(new THREE.Vector3(...DIVES[k].off)); _dlook.copy(anchor);
-    const e = THREE.MathUtils.smoothstep(d, 0, 1);
-    camPos.lerp(_dpos, e); look.lerp(_dlook, e);
-  }
+  // dives no longer move the camera: the ride stays wide and the muscles, labels and issues draw on in place
   camera.position.copy(camPos);
   camera.lookAt(look);
   sky.dome.position.copy(camera.position);
