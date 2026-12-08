@@ -94,15 +94,18 @@ body.ready::before { opacity: 0; }
 
 /* ---- anatomy dives: names on hairline leaders drawn out from the muscles themselves; concerns beside, no box */
 .callouts { position: fixed; inset: 0; z-index: 2; pointer-events: none; }
-.dive { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
-.dive .leads { position: absolute; left: 0; top: 0; overflow: visible; }
-.dive .leads path { fill: none; stroke: var(--ink-2); stroke-width: .9; stroke-dasharray: 600; stroke-dashoffset: 600; }
-.dive.on .leads path { animation: drawin 1.1s ease-out forwards; animation-delay: calc(0.9s + var(--i) * 0.14s); }
-@keyframes drawin { to { stroke-dashoffset: 0; } }
-.alabel { position: absolute; left: 0; top: 0; white-space: nowrap; font: 500 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); opacity: 0;
-  text-shadow: 0 0 1px var(--paper), 0 0 6px var(--paper), 0 0 14px var(--paper); }
-.dive.on .alabel { animation: namein .5s ease-out forwards; animation-delay: calc(1.5s + var(--i) * 0.14s); }
-@keyframes namein { to { opacity: 1; } }
+.stop { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.stop.on .concerns { pointer-events: auto; }
+.concerns ul.pages li { padding: 0; }
+.concerns ul.pages li::before { display: none; }
+.concerns ul.pages a { display: block; padding: 5px 0; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair); }
+.concerns ul.pages li:last-child a { border-bottom: 0; }
+.concerns ul.pages a:hover { color: var(--accent); }
+.concerns .book { display: inline-block; margin: 18px 0 0; padding: 12px 18px; background: var(--ink); color: var(--paper); text-decoration: none; font: 500 10.5px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; border-radius: 2px; }
+.concerns .book:hover { background: var(--accent); }
+.photo.float { position: absolute; left: 0; top: 0; padding: 8px; background: var(--paper); box-shadow: 0 14px 34px rgba(34, 40, 46, .16), 0 2px 6px rgba(34, 40, 46, .08); opacity: 0; visibility: hidden; transform-origin: 50% 50%; will-change: transform, opacity; }
+.photo.float img { aspect-ratio: auto; }
+.photo.float::before, .photo.float::after { inset: 8px; }
 .concerns { position: absolute; left: 8vw; bottom: 168px; width: min(420px, 84vw); pointer-events: auto; padding: 26px 30px 24px;
   background: var(--panel); backdrop-filter: blur(14px); border: 1px solid var(--hair); border-radius: 3px; transition: width .4s ease, left .4s ease, right .4s ease; }
 .concerns.right { left: auto; right: 8vw; }
@@ -115,19 +118,6 @@ body.ready::before { opacity: 0; }
 @media (max-width: 900px) { .concerns { left: 16px; bottom: 96px; padding: 18px 20px 16px; } .concerns.right { right: 16px; } }
 
 /* ---- the knowledge panel */
-.panel {
-  position: fixed; top: 0; right: 0; bottom: 0; width: min(420px, 92vw); z-index: 5; padding: 36px 36px 40px; overflow: auto;
-  background: var(--panel); backdrop-filter: blur(18px); border-left: 1px solid var(--hair);
-  transform: translateX(100%); transition: transform .5s cubic-bezier(.2,.7,.2,1);
-}
-.panel.open { transform: translateX(0); }
-.panel[hidden] { display: block; }
-.panel-close { position: absolute; top: 22px; right: 28px; background: none; border: 0; padding: 6px 0; color: var(--dim); font: 500 10px/1 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; }
-.panel h3 { font: 300 40px/1.05 var(--display); letter-spacing: -0.015em; margin: 10px 0 26px; }
-.panel h4 { font: 500 10px/1 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--dim); margin: 22px 0 10px; }
-.panel ul { list-style: none; margin: 0; padding: 0; }
-.panel li { font: 400 15px/1.55 var(--sans); color: var(--ink-2); padding: 9px 0; border-top: 1px solid var(--hair); }
-.panel-note { margin: 30px 0 0; font: 400 12px/1.5 var(--sans); color: var(--dim); font-style: italic; }
 
 /* header: logo + site map */
 .brand { display: flex; align-items: center; justify-content: space-between; gap: 24px; right: 32px; }
@@ -189,4 +179,3 @@ body.ready::before { opacity: 0; }
 .about .cols.two p + p { margin-top: 10px; }
 @media (max-width: 900px) { .practice { grid-template-columns: 1fr; } }
 .card { transition: opacity .6s; }
-body.diving .card { opacity: .18; }

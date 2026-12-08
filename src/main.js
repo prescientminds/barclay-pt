@@ -7,7 +7,7 @@ import { createSky } from './sky.js';
 import { createPost } from './post.js';
 import { createFlowers } from './flowers.js';
 import { STAGES } from './stages.js';
-import { AREAS } from './areas.js';
+import { STOPS, PHOTOS } from './stops.js';
 import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -63,117 +63,79 @@ document.querySelectorAll('.card').forEach((card) => {
   ScrollTrigger.create({ trigger: card, start: 'top 80%', onEnter: () => tl.play(), onLeaveBack: () => tl.pause(0) });
 });
 
-// ---- anatomy dives: the muscles draw onto the limb, names and concerns appear (camera stays on the ride)
-const DIVES = {
-  ankle: { win: [0.2, 0.275] },
-  knee: { win: [0.36, 0.435] },
-  hip: { win: [0.44, 0.515] },
-  back: { win: [0.8, 0.875] },
-  shoulder: { win: [0.92, 0.995] },
-};
-const anatLayer = document.querySelector('.callouts');
-const diveUI = AREAS.map((a) => {
-  const el = document.createElement('div'); el.className = 'dive';
-  el.innerHTML = `<svg class="leads" width="1" height="1"></svg><div class="labels"></div>
-    <div class="concerns"><h5>${a.name}</h5><ul>${a.issues.map((t) => `<li>${t}</li>`).join('')}</ul>
-      <p class="links">${(a.pages || []).map(([t, slug]) => `<a href="./issues/${slug}.html">${t}</a>`).join('')}</p></div>`;
-  anatLayer.appendChild(el);
-  return { a, el, leads: el.querySelector('.leads'), labels: el.querySelector('.labels'), concerns: el.querySelector('.concerns'), items: null, d: 0 };
+// ---- the ride's stops: three boxes in the slot beside the drawing, and photos floating through the free margin.
+// Nothing may rest on the drawing; its screen footprint comes from riderScreenBox() each frame.
+const overlay = document.querySelector('.callouts');
+const stopUI = STOPS.map((st) => {
+  const el = document.createElement('div'); el.className = 'stop';
+  const body = st.pages
+    ? `<ul class="pages">${st.pages.map(([t, slug]) => `<li><a href="./issues/${slug}.html">${t}</a></li>`).join('')}</ul>`
+    : `<ul>${st.lines.map((t) => `<li>${t}</li>`).join('')}</ul>`;
+  const links = st.links ? `<p class="links">${st.links.map(([t, h]) => `<a href="${h}"${h.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`).join('')}</p>` : '';
+  const cta = st.cta ? `<a class="book" href="${st.cta[1]}">${st.cta[0]}</a>` : '';
+  el.innerHTML = `<div class="concerns"><h5>${st.title}</h5>${body}${links}${cta}</div>`;
+  overlay.appendChild(el);
+  return { st, el, box: el.querySelector('.concerns'), d: 0, rising: true };
 });
-const panel = document.querySelector('.panel');
-function openPanel(a) {
-  panel.querySelector('[data-panel-structures]').textContent = a.structures;
-  panel.querySelector('[data-panel-name]').textContent = a.name;
-  panel.querySelector('[data-panel-issues]').innerHTML = a.issues.map((t) => `<li>${t}</li>`).join('');
-  panel.querySelector('[data-panel-exercises]').innerHTML = (a.pages || []).map(([t, slug]) => `<li><a href="./issues/${slug}.html">${t}</a></li>`).join('');
-  panel.hidden = false; requestAnimationFrame(() => panel.classList.add('open'));
-}
-function closePanel() { panel.classList.remove('open'); }
-panel.querySelector('.panel-close').addEventListener('click', closePanel);
-addEventListener('keydown', (e) => { if (e.key === 'Escape') closePanel(); });
+const photoUI = PHOTOS.map((ph) => {
+  const el = document.createElement('figure'); el.className = 'photo float';
+  el.style.setProperty('--tilt', `${ph.tilt}deg`);
+  el.innerHTML = `<img src="./photos/${ph.src}.jpg" alt="${ph.alt}" loading="lazy">`;
+  overlay.appendChild(el);
+  const img = el.querySelector('img');
+  return { ph, el, img, aspect: 1 };
+});
+for (const u of photoUI) { const set = () => { if (u.img.naturalWidth) u.aspect = u.img.naturalWidth / u.img.naturalHeight; }; u.img.addEventListener('load', set); set(); }
 const bell = (x, a, b) => { const w = (b - a) * 0.3; return THREE.MathUtils.smoothstep(x, a, a + w) * (1 - THREE.MathUtils.smoothstep(x, b - w, b)); };
-const _sp = new THREE.Vector3(), _ctr = new THREE.Vector3();
-function diveAmounts(assembly) {
-  const out = {};
-  for (const k in DIVES) out[k] = bell(assembly, DIVES[k].win[0], DIVES[k].win[1]);
-  return out;
-}
-function placeDives() {
-  for (const ui of diveUI) {
-    const d = rider.state.dive[ui.a.key] ?? 0;
-    const structs = rider.anatomy[ui.a.key] || [];
-    if (!ui.items) {
-      ui.items = structs.filter((st) => st.label).map((st, i) => {
-        const lab = document.createElement('span'); lab.className = 'alabel'; lab.textContent = st.label; lab.style.setProperty('--i', i); ui.labels.appendChild(lab);
-        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path'); path.style.setProperty('--i', i); ui.leads.appendChild(path);
-        return { st, lab, path };
-      });
-    }
+function placeOverlay(build) {
+  const bb = riderScreenBox();
+  const margin = 28, edge = 24, boxInset = innerWidth * 0.08;
+  const runL = bb.minX - margin, runR = innerWidth - bb.maxX - margin; // free run from each screen edge to the drawing
+  // the box: bottom left by default, narrowing to stay off the drawing; when the bike fills the left of the frame it
+  // takes the right slot instead, and if still crowded it slides outward toward the screen edge rather than narrowing past 290
+  const boxRight = runL - boxInset < 290 && runR > runL;
+  let boxOn = false, boxSideRight = false;
+  for (const ui of stopUI) {
+    const d = bell(build, ui.st.win[0], ui.st.win[1]);
     const on = d > 0.02;
-    if (on !== ui.d > 0.02) { ui.el.classList.toggle('on', on); document.body.classList.toggle('diving', diveUI.some((u) => (u === ui ? on : u.d > 0.02))); }
+    if (on !== ui.d > 0.02) ui.el.classList.toggle('on', on);
+    // the side settles while the box is still faint, then holds while it is up, unless that side stops fitting and the other would
+    const fitsL = runL - boxInset >= 290, fitsR = runR - boxInset >= 290;
+    if (d !== ui.d) ui.rising = d > ui.d;
+    if (ui.right === undefined || (d < 0.35 && ui.rising) || (ui.right ? !fitsR && fitsL : !fitsL && fitsR)) ui.right = boxRight;
     ui.d = d;
     ui.el.style.opacity = Math.min(1, d * 1.6).toFixed(3);
     if (!on) continue;
-    // screen centre of the area: the joint
-    _ctr.copy(rider.anchors[ui.a.anchor]).project(camera);
-    const cx = (_ctr.x + 1) / 2 * innerWidth, cy = (1 - _ctr.y) / 2 * innerHeight;
-    // the drawing's footprint on screen; no text may sit inside it
-    const bb = riderScreenBox();
-    const margin = 28, edge = 24;
-    const roomL = bb.minX - edge, roomR = innerWidth - edge - bb.maxX;
-    const labelW = 190;
-    const canL = roomL >= labelW + margin, canR = roomR >= labelW + margin;
-    const pts = ui.items.map((it) => { _sp.copy(it.st.world).project(camera); return { it, x: (_sp.x + 1) / 2 * innerWidth, y: (1 - _sp.y) / 2 * innerHeight }; });
-    // split by side of the joint when both margins have room; otherwise everything goes to the side that has it
-    let left, right;
-    if (canL && canR) { left = pts.filter((p) => p.x <= cx); right = pts.filter((p) => p.x > cx); }
-    else if (canL || (!canR && roomL >= roomR)) { left = pts; right = []; }
-    else { left = []; right = pts; }
-    // stage cards on screen are obstacles too
-    // obstacles besides the drawing: any stage card, and the issues box in its slot
-    const boxR = ui.concerns.getBoundingClientRect();
-    const cards = [...document.querySelectorAll('.card')].map((c) => c.getBoundingClientRect()).filter((r) => r.bottom > 0 && r.top < innerHeight && r.width > 0);
-    if (boxR.width) cards.push({ left: boxR.left - 16, right: boxR.right + 16, top: boxR.top - 16, bottom: boxR.bottom + 16 });
-    const hits = (r, obs) => obs.some((o) => r.left < o.right && r.right > o.left && r.top < o.bottom && r.bottom > o.top);
-    const drawing = { left: bb.minX, right: bb.maxX, top: bb.minY, bottom: bb.maxY };
-    const columns = [];
-    const place = (arr, side) => {
-      if (!arr.length) return;
-      arr.sort((p, q) => p.y - q.y);
-      const lx = side > 0 ? Math.min(bb.maxX + margin, innerWidth - edge - labelW) : Math.max(bb.minX - margin, edge + labelW);
-      const n = arr.length, span = (n - 1) * 24;
-      let top = Math.max(72, Math.min(cy - span / 2, innerHeight - 72 - span));
-      const colRect = (t) => ({ left: side > 0 ? lx : lx - labelW, right: side > 0 ? lx + labelW : lx, top: t - 12, bottom: t + span + 12 });
-      // slide the column off any card it would sit on
-      for (let k = 0; k < 6 && hits(colRect(top), cards); k++) {
-        const c = cards.find((o) => hits(colRect(top), [o]));
-        const up = c.top - span - 36, down = c.bottom + 24;
-        top = (up >= 72 && (cy - up) <= (down - cy)) ? up : Math.min(down, innerHeight - 72 - span);
-        if (top === down && hits(colRect(top), cards)) break;
-      }
-      columns.push(colRect(top));
-      let lastY = -1e9;
-      arr.forEach((p, i) => {
-        const ly = Math.max(top + i * 24, lastY + 24); lastY = ly;
-        p.it.lab.style.transform = `translate(${lx}px, ${ly}px) translate(${side > 0 ? '0' : '-100%'}, -50%)`;
-        const kx = side > 0 ? Math.max(p.x + 14, lx - 40) : Math.min(p.x - 14, lx + 40);
-        p.it.path.setAttribute('d', `M${p.x} ${p.y} L${kx} ${ly} L${lx - side * 6} ${ly}`);
-      });
-    };
-    place(left, -1); place(right, 1);
-    // the issues box sits bottom left and narrows so it never reaches the drawing;
-    // when the bike fills the left of the frame (end of the ride) it moves to the right slot instead
-    // and if the drawing still crowds it, it slides outward toward the screen edge rather than narrowing past 290
-    const boxInset = innerWidth * 0.08, edgeMin = 24;
-    const runL = bb.minX - margin, runR = innerWidth - bb.maxX - margin; // free run from the screen edge
-    const onRight = runL - boxInset < 290 && runR > runL;
-    const room = onRight ? runR : runL;
+    boxOn = true; boxSideRight = ui.right;
+    const room = ui.right ? runR : runL;
     const w = Math.round(Math.max(290, Math.min(420, room - boxInset)));
-    const inset = Math.round(Math.min(boxInset, Math.max(edgeMin, room - w)));
-    ui.concerns.classList.toggle('right', onRight);
-    ui.concerns.style.width = `${w}px`;
-    ui.concerns.style.left = onRight ? 'auto' : `${inset}px`;
-    ui.concerns.style.right = onRight ? `${inset}px` : 'auto';
+    const inset = Math.round(Math.min(boxInset, Math.max(edge, room - w)));
+    ui.box.classList.toggle('right', ui.right);
+    ui.box.style.width = `${w}px`;
+    ui.box.style.left = ui.right ? 'auto' : `${inset}px`;
+    ui.box.style.right = ui.right ? `${inset}px` : 'auto';
+  }
+  // photos float in the column across from the box (or whichever side is freer when no box is up),
+  // upper or lower half, rising slowly through their window; they fade out when the column is too narrow
+  const photoRight = boxOn ? !boxSideRight : runR >= runL;
+  const run = photoRight ? runR : runL;
+  const column = run - edge;
+  const fit = THREE.MathUtils.clamp((column - 150) / 90, 0, 1);
+  for (const u of photoUI) {
+    const [a, b] = u.ph.win;
+    const d = bell(build, a, b) * fit;
+    u.el.style.opacity = d.toFixed(3);
+    if (d < 0.01) { u.el.style.visibility = 'hidden'; continue; }
+    u.el.style.visibility = 'visible';
+    const maxH = Math.min(260, innerHeight * 0.3);
+    const w = Math.round(Math.max(120, Math.min(300, column, maxH * u.aspect)));
+    const h = Math.round(w / u.aspect);
+    const t = (build - a) / (b - a);
+    const drift = (0.5 - t) * 90;
+    const x = photoRight ? Math.round(bb.maxX + margin + (column - w) / 2) : Math.round(bb.minX - margin - (column - w) / 2 - w);
+    const y = u.ph.slot === 'upper' ? Math.round(96 + drift) : Math.round(innerHeight - 184 - h + drift);
+    u.el.style.width = `${w}px`;
+    u.el.style.transform = `translate(${x}px, ${y}px) rotate(var(--tilt))`;
   }
 }
 
@@ -217,9 +179,9 @@ const buildTrigger = ScrollTrigger.create({
   onUpdate: (self) => { state.build = self.progress; },
 });
 let cadenceNow = 0;
-// site map: jump to the middle of a dive window; the ride's scroll range is `main`
+// site map: jump to the middle of a stop's window; the ride's scroll range is `main`
 const mainEl = document.querySelector('main');
-const jumpTo = (key) => { const [a, b] = DIVES[key].win; const build = ((a + b) / 2) * 0.8; const y = build * (mainEl.offsetHeight - innerHeight); window.scrollTo({ top: y, behavior: 'smooth' }); };
+const jumpTo = (key) => { const [a, b] = STOPS.find((s) => s.key === key).win; const y = ((a + b) / 2) * (mainEl.offsetHeight - innerHeight); window.scrollTo({ top: y, behavior: 'smooth' }); };
 document.querySelectorAll('.sitemap a[data-jump]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); jumpTo(a.dataset.jump); }));
 
 
@@ -269,7 +231,6 @@ renderer.setAnimationLoop((now) => {
   cadenceNow = lerp(cadenceNow, target, 1 - Math.exp(-dt * (target > cadenceNow ? 4 : 1.2)));
   const cadence = cadenceNow;
   const assembly = THREE.MathUtils.clamp(state.build / 0.8, 0, 1);
-  rider.state.dive = diveAmounts(assembly);
   rider.update(dt, cadence, assembly, (a.chainring / a.cog) * (1 - f) + (b.chainring / b.cog) * f);
 
   const tu = terrain.material.uniforms;
@@ -304,7 +265,7 @@ renderer.setAnimationLoop((now) => {
 
   flowers.update(now * 0.001, THREE.MathUtils.clamp(p - 2, 0, 1));
   document.body.classList.toggle('scrolled', scrollY > 60);
-  placeDives();
+  placeOverlay(state.build);
   const veil = 1 - THREE.MathUtils.smoothstep(state.build, 0.01, 0.16);
   tu.uVeil.value = veil; sky.uniforms.uVeil.value = veil;
   tu.uRes.value.set(innerWidth * renderer.getPixelRatio(), innerHeight * renderer.getPixelRatio()); sky.uniforms.uRes.value.copy(tu.uRes.value);

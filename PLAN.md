@@ -50,6 +50,9 @@ ankle → foot-numbness · knee → anterior-knee-pain, it-band-pain · hip → 
 - LIVE: https://prescientminds.github.io/barclay-pt/ (verified: index, issue pages, photos, fonts, terrain all 200; rider renders; only 404 is the root favicon). Redeploy = `npm run build && npx gh-pages -d dist`; source = `git push`.
 - 2026-11-30: favicon set from the gear mark (`public/brand/favicon-32/64.png`, `apple-touch-icon.png`, `icon-512.png`), linked on index and issue pages; live. Labels verified clear of the issues box on the live hip dive.
 
+## 2026-12-07 — stops replace the anatomy dives
+Michael's call: the ride no longer focuses on body parts. Three stops in the box slot (`src/stops.js`): About Barclay Physical Therapy, Common issues (the eight pages), Optimize performance with the Book button. Ten photos float through the free margin across from the box (`PHOTOS` in the same file), rising slowly through their window, hidden when the column is under ~150px. Nothing rests on the drawing: `placeOverlay()` in `src/main.js` reads `riderScreenBox()` each frame; the box picks its side while fading in and holds it, yielding only if that side stops fitting while the other does. Nav is now About · Issues · Book, jumping to the stops. Muscle labels, lead lines, the anatomy panel and `src/areas.js` are gone. Stop copy is draft for Will to approve.
+
 ## Open
 - About copy: Will's answers (`QUESTIONS-FOR-WILL.md`) for Who / What he does / Other clients; confirm he served as Project Echelon Racing's PT; confirm the headshot choice.
 - Book link: `.cta` points to `#`; needs a booking URL or email.
